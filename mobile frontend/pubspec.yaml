@@ -1,0 +1,63 @@
+name: olivecare_app
+description: OliveCare Flutter Mobile App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  
+  # HTTP & Auth
+  dio: ^5.3.0
+  flutter_secure_storage: ^9.0.0
+
+  # Navigation
+  go_router: ^12.0.0
+
+  # State Management
+  provider: ^6.1.0
+
+  # Image
+  image_picker: ^1.0.4
+  cached_network_image: ^3.3.0
+
+  # Charts
+  fl_chart: ^0.65.0
+
+  # Map
+  flutter_map: ^6.0.0
+  geolocator: ^10.0.0
+  latlong2: ^0.9.0
+
+  # Notifications
+  flutter_local_notifications: ^16.0.0
+  firebase_messaging: ^14.7.0
+  firebase_core: ^2.24.0
+
+  # i18n
+  intl: 0.20.2
+
+  # UI
+  shimmer: ^3.0.0
+  lottie: ^2.7.0
+  table_calendar: ^3.0.9
+
+  # Utils
+  image_cropper: 12.0.0
+  permission_handler: ^11.0.0
+  url_launcher: ^6.2.0
+  share_plus: ^7.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true

@@ -1,0 +1,6 @@
+{
+  "appTitle": "OliveCare",
+  "@appTitle": {
+    "description": "The application title"
+  }
+}

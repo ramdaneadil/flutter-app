@@ -1,0 +1,3475 @@
+<!-- Splash Screen -->
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface": "#FFFFFF",
+                      "outline-variant": "#c1c8c2",
+                      "text-primary": "#1A1A1A",
+                      "outline": "#717973",
+                      "background": "#f9faf6",
+                      "on-error": "#ffffff",
+                      "on-primary": "#ffffff",
+                      "surface-dim": "#dadad7",
+                      "on-tertiary-fixed": "#331111",
+                      "border": "#CDD4C6",
+                      "on-surface-variant": "#414844",
+                      "surface-container-highest": "#e2e3e0",
+                      "inverse-primary": "#a5d0b9",
+                      "primary-fixed-dim": "#a5d0b9",
+                      "on-secondary-fixed": "#002114",
+                      "on-primary-fixed": "#002114",
+                      "accent-success": "#52B788",
+                      "tertiary-fixed-dim": "#f5b7b4",
+                      "on-tertiary": "#ffffff",
+                      "tertiary-fixed": "#ffdad8",
+                      "on-background": "#1a1c1a",
+                      "on-primary-fixed-variant": "#274e3d",
+                      "error": "#ba1a1a",
+                      "inverse-surface": "#2f312f",
+                      "surface-variant": "#e2e3e0",
+                      "secondary-container": "#aeeecb",
+                      "text-secondary": "#6B7280",
+                      "on-secondary-fixed-variant": "#0e5138",
+                      "secondary-fixed-dim": "#95d4b3",
+                      "primary-container": "#1b4332",
+                      "background-alt": "#F1F5F0",
+                      "tertiary-container": "#5a302f",
+                      "on-secondary-container": "#316e52",
+                      "on-tertiary-container": "#d29895",
+                      "tertiary": "#401b1b",
+                      "primary-fixed": "#c1ecd4",
+                      "surface-container-high": "#e8e8e5",
+                      "inverse-on-surface": "#f0f1ee",
+                      "error-container": "#ffdad6",
+                      "surface-tint": "#3f6653",
+                      "warning": "#F4A261",
+                      "danger": "#E63946",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary": "#2c694e",
+                      "on-secondary": "#ffffff",
+                      "surface-bright": "#f9faf6",
+                      "secondary-fixed": "#b1f0ce",
+                      "on-error-container": "#93000a",
+                      "info": "#457B9D",
+                      "surface-container": "#eeeeeb",
+                      "primary": "#012d1d",
+                      "on-surface": "#1a1c1a",
+                      "surface-container-low": "#f3f4f1",
+                      "on-primary-container": "#86af99",
+                      "on-tertiary-fixed-variant": "#673a39"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "gutter": "16px",
+                      "base": "8px",
+                      "xl": "32px",
+                      "md": "16px",
+                      "sm": "8px",
+                      "xs": "4px",
+                      "lg": "24px",
+                      "card-padding": "16px"
+              },
+              "fontFamily": {
+                      "h3": ["Work Sans"],
+                      "h1": ["Work Sans"],
+                      "body": ["Work Sans"],
+                      "h2": ["Work Sans"],
+                      "button": ["Work Sans"],
+                      "caption": ["Work Sans"]
+              },
+              "fontSize": {
+                      "h3": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                      "h1": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                      "body": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "h2": ["20px", {"lineHeight": "28px", "fontWeight": "700"}],
+                      "button": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                      "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Work Sans', sans-serif;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-primary-container">
+<!-- SplashScreen Canvas -->
+<main class="relative h-screen w-full flex flex-col items-center justify-center bg-[#1B4332] overflow-hidden">
+<!-- Background Texture (Subtle) -->
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<div class="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] rounded-full bg-[#52B788] blur-[120px]"></div>
+<div class="absolute bottom-[-5%] right-[-5%] w-[30%] h-[30%] rounded-full bg-[#2D6A4F] blur-[100px]"></div>
+</div>
+<!-- Central Content Brand Area -->
+<div class="relative z-10 flex flex-col items-center gap-6 animate-pulse">
+<!-- Logo Container -->
+<div class="w-32 h-32 flex items-center justify-center bg-white/5 rounded-full border border-white/10 backdrop-blur-md">
+<span class="material-symbols-outlined text-[80px] text-white" data-icon="potted_plant">
+                    potted_plant
+                </span>
+</div>
+<!-- Brand Identity -->
+<div class="text-center">
+<h1 class="font-h1 text-[28px] text-white font-bold tracking-tight mb-2">
+                    OliveCare
+                </h1>
+<p class="font-body text-[16px] text-[#52B788] font-medium tracking-wide">
+                    Protégez vos oliviers
+                </p>
+</div>
+</div>
+<!-- Loading Indicator Area -->
+<div class="absolute bottom-16 flex flex-col items-center gap-4 w-full px-12">
+<!-- Progress Bar Track -->
+<div class="w-full max-w-[200px] h-1 bg-white/10 rounded-full overflow-hidden">
+<!-- Progress Fill -->
+<div class="h-full bg-accent-success w-1/3 rounded-full shadow-[0_0_10px_rgba(82,183,136,0.5)]"></div>
+</div>
+<span class="font-caption text-white/40 uppercase tracking-[2px] text-[10px] font-semibold">
+                Initialisation
+            </span>
+</div>
+<!-- Decorative Image Context (Implicitly rendered via Background) -->
+<div class="sr-only">
+<img data-alt="A cinematic, high-resolution close-up of a vibrant green olive branch with lush silver-green leaves against a deep emerald green background. The lighting is soft and atmospheric, highlighting the natural textures and morning dew on the leaves, evoking a sense of growth, vitality, and advanced agricultural care. The visual style is modern corporate, minimalist, and serene, using a sophisticated dark green palette consistent with the OliveCare brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCg1BRPdlfgCeNN_jFSJYzsuSMAvy3W5obtlW1W68PHn4YN_ccHqOvwg634EkygSqPYuNHUcrwP4ZDaEgmXPV0W10zxvirA1tfYHRsVDk91BlloWDovrJNecJ-6Kh4PLepfLnyYCTB95xWnBPpx0IB7mema2WJazyE21BacvtEN2gkcxcr-4XACrmOpt6nIUQBqtURbs7_CpF-bbbq-X2_i5vmRWKLPfMZROq2oDNMH_fQjrL5-PyhUj7NFJiwQxtSRZtwUwi9CNnM"/>
+</div>
+</main>
+<!-- Shell Constraint Logic: SplashScreen is a transactional/onboarding page, so BottomNavBar and TopAppBar are suppressed. -->
+</body></html>
+
+<!-- Marketing Screen -->
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#FFFFFF",
+                        "outline-variant": "#c1c8c2",
+                        "text-primary": "#1A1A1A",
+                        "outline": "#717973",
+                        "background": "#f9faf6",
+                        "on-error": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#dadad7",
+                        "on-tertiary-fixed": "#331111",
+                        "border": "#CDD4C6",
+                        "on-surface-variant": "#414844",
+                        "surface-container-highest": "#e2e3e0",
+                        "inverse-primary": "#a5d0b9",
+                        "primary-fixed-dim": "#a5d0b9",
+                        "on-secondary-fixed": "#002114",
+                        "on-primary-fixed": "#002114",
+                        "accent-success": "#52B788",
+                        "tertiary-fixed-dim": "#f5b7b4",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed": "#ffdad8",
+                        "on-background": "#1a1c1a",
+                        "on-primary-fixed-variant": "#274e3d",
+                        "error": "#ba1a1a",
+                        "inverse-surface": "#2f312f",
+                        "surface-variant": "#e2e3e0",
+                        "secondary-container": "#aeeecb",
+                        "text-secondary": "#6B7280",
+                        "on-secondary-fixed-variant": "#0e5138",
+                        "secondary-fixed-dim": "#95d4b3",
+                        "primary-container": "#1b4332",
+                        "background-alt": "#F1F5F0",
+                        "tertiary-container": "#5a302f",
+                        "on-secondary-container": "#316e52",
+                        "on-tertiary-container": "#d29895",
+                        "tertiary": "#401b1b",
+                        "primary-fixed": "#c1ecd4",
+                        "surface-container-high": "#e8e8e5",
+                        "inverse-on-surface": "#f0f1ee",
+                        "error-container": "#ffdad6",
+                        "surface-tint": "#3f6653",
+                        "warning": "#F4A261",
+                        "danger": "#E63946",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#2c694e",
+                        "on-secondary": "#ffffff",
+                        "surface-bright": "#f9faf6",
+                        "secondary-fixed": "#b1f0ce",
+                        "on-error-container": "#93000a",
+                        "info": "#457B9D",
+                        "surface-container": "#eeeeeb",
+                        "primary": "#012d1d",
+                        "on-surface": "#1a1c1a",
+                        "surface-container-low": "#f3f4f1",
+                        "on-primary-container": "#86af99",
+                        "on-tertiary-fixed-variant": "#673a39"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "16px",
+                        "base": "8px",
+                        "xl": "32px",
+                        "md": "16px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "lg": "24px",
+                        "card-padding": "16px"
+                    },
+                    "fontFamily": {
+                        "h3": ["Work Sans"],
+                        "h1": ["Work Sans"],
+                        "body": ["Work Sans"],
+                        "h2": ["Work Sans"],
+                        "button": ["Work Sans"],
+                        "caption": ["Work Sans"]
+                    },
+                    "fontSize": {
+                        "h3": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "h1": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "body": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "h2": ["20px", {"lineHeight": "28px", "fontWeight": "700"}],
+                        "button": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                        "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hero-gradient {
+            background: linear-gradient(180deg, #1B4332 0%, #2D6A4F 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body text-text-primary antialiased">
+<!-- Top Navigation Bar -->
+<header class="flex justify-between items-center w-full px-4 h-16 bg-[#F1F5F0] dark:bg-stone-950 border-b border-[#CDD4C6] dark:border-stone-800 fixed top-0 z-[100]">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-xl text-[#1B4332]" data-icon="potted_plant">potted_plant</span>
+<span class="text-xl font-bold text-[#1B4332] dark:text-emerald-500 font-h1">OliveCare</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-button text-button text-[#1B4332] font-bold" href="#">Accueil</a>
+<a class="font-button text-button text-[#2D6A4F]" href="#">Solutions</a>
+<a class="font-button text-button text-[#2D6A4F]" href="#">Expertise</a>
+</div>
+<div class="w-8 h-8 rounded-full overflow-hidden border border-border">
+<img alt="User profile picture" data-alt="A professional studio portrait of a modern agriculturist looking at the camera with a friendly and confident expression. The lighting is soft and natural, emphasizing a professional and trustworthy persona. The background is a blurred, high-end laboratory or high-tech greenhouse, blending the worlds of traditional farming and cutting-edge biotechnology in a clean, modern aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiCWYGSrAWy8suwwTzkJG9hCQ6QAOwXlE0BwvFI4Uumbz4Bfvf2OazZQZRJNoZF5EWnpFNzz-8GKmwXjbbEMjcxJlI-bgHgwA-tDvdJs2AZQSYi9EiSX-K0rYoe_e7AFH-9_wGVwcRb2R8EEFooBv4PlCqaG1RWkY5U5mBTLRiu6GI64nVRy21FGnwahUNCz4jJ4d4AtlzfINLzHqWhwDHnWz06iEKUm8GkwVYPSLCbM9U0e0BWrsYFFdvYA3PFyk_NMkoyYCZ5Zs"/>
+</div>
+</header>
+<main class="pt-16">
+<!-- Hero Section -->
+<section class="hero-gradient min-h-[530px] flex flex-col items-center justify-center text-center px-gutter py-xl">
+<div class="max-w-4xl mx-auto space-y-md">
+<h1 class="font-h1 text-4xl md:text-5xl text-white leading-tight">
+                    Protégez vos oliviers avec l'Intelligence Artificielle
+                </h1>
+<p class="text-on-primary-container text-lg md:text-xl max-w-2xl mx-auto opacity-90">
+                    Utilisez notre technologie de pointe pour détecter les maladies, optimiser vos récoltes et assurer la santé durable de votre oliveraie.
+                </p>
+<div class="flex flex-col sm:flex-row gap-md justify-center pt-md">
+<button class="h-[48px] px-8 bg-surface text-primary font-button text-button rounded-xl shadow-lg hover:bg-background-alt transition-colors duration-200">
+                        Créer un compte
+                    </button>
+<button class="h-[48px] px-8 border border-white text-white font-button text-button rounded-xl hover:bg-white/10 transition-colors duration-200">
+                        Login
+                    </button>
+</div>
+</div>
+</section>
+<!-- Feature Cards Section -->
+<section class="px-gutter py-xl -mt-16 relative z-10">
+<div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-md">
+<!-- Diagnosis Card -->
+<div class="bg-surface p-card-padding rounded-xl shadow-sm border-l-4 border-accent-success">
+<div class="w-12 h-12 bg-background-alt rounded-lg flex items-center justify-center mb-md">
+<span class="material-symbols-outlined text-primary" data-icon="camera">camera</span>
+</div>
+<h3 class="font-h3 text-h3 mb-sm">Diagnosis</h3>
+<p class="text-text-secondary text-body">Analyse instantanée de vos feuilles par IA pour détecter Xylella et autres pathologies.</p>
+</div>
+<!-- Dashboard Card -->
+<div class="bg-surface p-card-padding rounded-xl shadow-sm border-l-4 border-info">
+<div class="w-12 h-12 bg-background-alt rounded-lg flex items-center justify-center mb-md">
+<span class="material-symbols-outlined text-primary" data-icon="dashboard">dashboard</span>
+</div>
+<h3 class="font-h3 text-h3 mb-sm">Dashboard</h3>
+<p class="text-text-secondary text-body">Suivi complet de votre parcelle avec statistiques de croissance et alertes santé.</p>
+</div>
+<!-- Weather Card -->
+<div class="bg-surface p-card-padding rounded-xl shadow-sm border-l-4 border-warning">
+<div class="w-12 h-12 bg-background-alt rounded-lg flex items-center justify-center mb-md">
+<span class="material-symbols-outlined text-primary" data-icon="cloudy_snowing">cloudy_snowing</span>
+</div>
+<h3 class="font-h3 text-h3 mb-sm">Weather</h3>
+<p class="text-text-secondary text-body">Prévisions agrométéorologiques locales pour planifier vos traitements et l'irrigation.</p>
+</div>
+</div>
+</section>
+<!-- How it Works Section -->
+<section class="px-gutter py-xl bg-surface">
+<div class="max-w-6xl mx-auto">
+<div class="text-center mb-xl">
+<h2 class="font-h2 text-h2 text-primary">Comment ça marche ?</h2>
+<div class="w-16 h-1 bg-accent-success mx-auto mt-sm rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg relative">
+<!-- Step 1 -->
+<div class="flex flex-col items-center text-center space-y-md">
+<div class="w-16 h-16 rounded-full bg-primary-container flex items-center justify-center text-white font-bold text-xl relative z-10 shadow-md">1</div>
+<h4 class="font-h3 text-h3">Photo</h4>
+<p class="text-text-secondary text-body">Prenez une photo claire des feuilles de votre olivier directement depuis le champ.</p>
+<div class="w-full h-40 rounded-xl overflow-hidden shadow-inner">
+<img class="w-full h-full object-cover" data-alt="A high-resolution close-up photo of vibrant green olive leaves being photographed by a modern smartphone held by a farmer. The lighting is bright sunlight, typical of a Mediterranean olive grove. The background shows a beautifully managed orchard with soft, dappled shadows on the soil, conveying a professional and healthy agricultural environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAg2hxzpNP7FLxioNEWB6e-p_C9MvFe9rumbbzJ411sQNEH8px4iXcl9pNf44T-6AbQweu4CgcfgX5ea67b-0AKAU20wjg3D1Vd_HHxzUvHDr8XwQ-SSetrIbwpCCBVoyjnpu_ESePUAXmE9N7fBXdcW2Ov8CCtID0iFgZBJ88d5nStls64MCXtJ75il2b55IvWe_drwM5Jv16Olgf7sHnsMlf2KLlExSOM5-oMWxM7_NGU1_sPiruC6btOwkUCI8Mc69tHE-mcTDc"/>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="flex flex-col items-center text-center space-y-md">
+<div class="w-16 h-16 rounded-full bg-primary-container flex items-center justify-center text-white font-bold text-xl relative z-10 shadow-md">2</div>
+<h4 class="font-h3 text-h3">IA</h4>
+<p class="text-text-secondary text-body">Notre algorithme scanne l'image en millisecondes pour identifier des anomalies visuelles.</p>
+<div class="w-full h-40 rounded-xl bg-primary flex items-center justify-center overflow-hidden">
+<div class="relative w-full h-full opacity-50">
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-accent-success/40 via-transparent to-transparent"></div>
+</div>
+<span class="material-symbols-outlined text-white text-5xl absolute" data-icon="memory">memory</span>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="flex flex-col items-center text-center space-y-md">
+<div class="w-16 h-16 rounded-full bg-primary-container flex items-center justify-center text-white font-bold text-xl relative z-10 shadow-md">3</div>
+<h4 class="font-h3 text-h3">Rapport</h4>
+<p class="text-text-secondary text-body">Recevez un rapport détaillé avec des recommandations d'experts pour vos arbres.</p>
+<div class="w-full h-40 rounded-xl border border-border bg-background-alt p-md flex flex-col gap-xs">
+<div class="h-4 bg-accent-success/20 rounded-full w-3/4"></div>
+<div class="h-4 bg-accent-success/20 rounded-full w-full"></div>
+<div class="h-4 bg-accent-success/20 rounded-full w-2/3"></div>
+<div class="mt-auto h-8 bg-accent-success rounded-lg flex items-center px-sm">
+<span class="material-symbols-outlined text-white text-sm mr-sm" data-icon="check_circle">check_circle</span>
+<span class="text-[10px] text-white font-bold uppercase">Sain</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA Section -->
+<section class="bg-accent-success px-gutter py-xl">
+<div class="max-w-4xl mx-auto bg-primary-container rounded-3xl p-xl text-center shadow-xl">
+<h2 class="font-h1 text-white text-3xl mb-md">Prêt à transformer votre oliveraie ?</h2>
+<p class="text-on-primary-container mb-xl text-lg opacity-80">
+                    Rejoignez des milliers d'agriculteurs qui utilisent déjà OliveCare pour optimiser leur production.
+                </p>
+<button class="h-[52px] px-12 bg-white text-primary-container font-button text-button rounded-full shadow-lg hover:scale-105 transition-transform duration-200">
+                    Commencer maintenant gratuitement
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer Space for Mobile Bottom Nav -->
+<div class="h-[60px] md:hidden"></div>
+<!-- Bottom Navigation Bar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 w-full flex justify-around items-center h-[60px] px-2 pb-safe bg-[#1B4332] dark:bg-stone-900 z-[100] shadow-[0_-2px_10px_rgba(0,0,0,0.1)]">
+<a class="flex flex-col items-center justify-center text-emerald-100/70 p-2" href="#">
+<span class="material-symbols-outlined" data-icon="camera">camera</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-wider">Diagnosis</span>
+</a>
+<a class="flex flex-col items-center justify-center text-emerald-100/70 p-2" href="#">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-wider">History</span>
+</a>
+<a class="flex flex-col items-center justify-center text-emerald-100/70 p-2" href="#">
+<span class="material-symbols-outlined" data-icon="cloudy_snowing">cloudy_snowing</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-wider">Weather</span>
+</a>
+<a class="flex flex-col items-center justify-center text-emerald-100/70 p-2" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-wider">Profile</span>
+</a>
+</nav>
+</body></html>
+
+<!-- Login Screen -->
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#FFFFFF",
+                        "outline-variant": "#c1c8c2",
+                        "text-primary": "#1A1A1A",
+                        "outline": "#717973",
+                        "background": "#f9faf6",
+                        "on-error": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#dadad7",
+                        "on-tertiary-fixed": "#331111",
+                        "border": "#CDD4C6",
+                        "on-surface-variant": "#414844",
+                        "surface-container-highest": "#e2e3e0",
+                        "inverse-primary": "#a5d0b9",
+                        "primary-fixed-dim": "#a5d0b9",
+                        "on-secondary-fixed": "#002114",
+                        "on-primary-fixed": "#002114",
+                        "accent-success": "#52B788",
+                        "tertiary-fixed-dim": "#f5b7b4",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed": "#ffdad8",
+                        "on-background": "#1a1c1a",
+                        "on-primary-fixed-variant": "#274e3d",
+                        "error": "#ba1a1a",
+                        "inverse-surface": "#2f312f",
+                        "surface-variant": "#e2e3e0",
+                        "secondary-container": "#aeeecb",
+                        "text-secondary": "#6B7280",
+                        "on-secondary-fixed-variant": "#0e5138",
+                        "secondary-fixed-dim": "#95d4b3",
+                        "primary-container": "#1b4332",
+                        "background-alt": "#F1F5F0",
+                        "tertiary-container": "#5a302f",
+                        "on-secondary-container": "#316e52",
+                        "on-tertiary-container": "#d29895",
+                        "tertiary": "#401b1b",
+                        "primary-fixed": "#c1ecd4",
+                        "surface-container-high": "#e8e8e5",
+                        "inverse-on-surface": "#f0f1ee",
+                        "error-container": "#ffdad6",
+                        "surface-tint": "#3f6653",
+                        "warning": "#F4A261",
+                        "danger": "#E63946",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#2c694e",
+                        "on-secondary": "#ffffff",
+                        "surface-bright": "#f9faf6",
+                        "secondary-fixed": "#b1f0ce",
+                        "on-error-container": "#93000a",
+                        "info": "#457B9D",
+                        "surface-container": "#eeeeeb",
+                        "primary": "#012d1d",
+                        "on-surface": "#1a1c1a",
+                        "surface-container-low": "#f3f4f1",
+                        "on-primary-container": "#86af99",
+                        "on-tertiary-fixed-variant": "#673a39"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "16px",
+                        "base": "8px",
+                        "xl": "32px",
+                        "md": "16px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "lg": "24px",
+                        "card-padding": "16px"
+                    },
+                    "fontFamily": {
+                        "h3": ["Work Sans"],
+                        "h1": ["Work Sans"],
+                        "body": ["Work Sans"],
+                        "h2": ["Work Sans"],
+                        "button": ["Work Sans"],
+                        "caption": ["Work Sans"]
+                    },
+                    "fontSize": {
+                        "h3": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "h1": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "body": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "h2": ["20px", {"lineHeight": "28px", "fontWeight": "700"}],
+                        "button": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                        "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Work Sans', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-alt text-on-background min-h-screen flex flex-col">
+<!-- Suppression of TopAppBar and BottomNavBar as per the "Linear/Transactional" rule for Login Screens -->
+<main class="flex-grow flex items-center justify-center px-gutter py-xl">
+<div class="w-full max-w-md space-y-xl">
+<!-- Logo Section -->
+<div class="flex flex-col items-center space-y-md">
+<div class="w-[80px] h-[80px] bg-primary-container rounded-xl flex items-center justify-center shadow-lg overflow-hidden">
+<img alt="OliveCare Logo" class="w-full h-full object-cover" data-alt="A professional minimalist logo for an agricultural AI brand featuring abstract olive branch patterns and geometric plant shapes. The icon is rendered in a deep emerald green background with crisp white linework. The aesthetic is clean, corporate, and trustworthy, reflecting a modern light-mode interface focused on plant health and technology." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSfEGjeW5elWmJM-qAEKfoEtlqKstu4wupPovxdAkHYiM3VAaXERwmy-uhmcosqcKxO2OOJfz-f1-uAG9xq9Ap0l4Hn6_8yG_1ML36DvtHMlZZ7Pd5RG6XRXmOXdR3MI2IOR1cGmfyx8wVoH-vR3ksBvNsuTUPYsRDgNLBbG0RboApn_PSY2P0g7V9U1XdMtYd84hbtjqfKmS_353ciLcVJSm_atUDrRWOxv3HuzLNaeCdlMAzsIzTeoVrqs4tHmNaQBI5E1pk8Io"/>
+</div>
+<div class="text-center space-y-xs">
+<h1 class="font-h1 text-h1 text-primary-container">Bon retour 👋</h1>
+<p class="font-body text-body text-text-secondary">Connectez-vous pour gérer vos vergers</p>
+</div>
+</div>
+<!-- Login Form -->
+<div class="bg-surface rounded-xl p-card-padding shadow-sm border border-border">
+<form action="#" class="space-y-lg" method="POST">
+<div class="space-y-sm">
+<label class="font-h3 text-h3 text-on-surface" for="email">Email</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-md top-1/2 -translate-y-1/2 text-outline">mail</span>
+<input class="w-full h-[52px] pl-[48px] pr-md bg-surface border border-border rounded-lg font-body text-body focus:ring-1 focus:ring-primary-container focus:border-primary-container outline-none transition-all placeholder:text-outline-variant" id="email" name="email" placeholder="agriculteur@olivecare.com" required="" type="email"/>
+</div>
+</div>
+<div class="space-y-sm">
+<div class="flex justify-between items-center">
+<label class="font-h3 text-h3 text-on-surface" for="password">Mot de passe</label>
+<a class="font-caption text-caption text-info hover:underline" href="#">Mot de passe oublié ?</a>
+</div>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-md top-1/2 -translate-y-1/2 text-outline">lock</span>
+<input class="w-full h-[52px] pl-[48px] pr-md bg-surface border border-border rounded-lg font-body text-body focus:ring-1 focus:ring-primary-container focus:border-primary-container outline-none transition-all placeholder:text-outline-variant" id="password" name="password" placeholder="••••••••" required="" type="password"/>
+</div>
+</div>
+<button class="w-full h-[48px] bg-primary-container text-on-primary font-button text-button rounded-lg hover:brightness-110 active:scale-[0.98] transition-all flex items-center justify-center space-x-sm" type="submit">
+<span>Se connecter</span>
+<span class="material-symbols-outlined text-[20px]">login</span>
+</button>
+</form>
+</div>
+<!-- Register Link -->
+<div class="text-center space-y-md">
+<p class="font-body text-body text-text-secondary">
+                    Nouveau sur OliveCare ? 
+                    <a class="text-primary-container font-h3 hover:underline" href="#">Créer un compte</a>
+</p>
+<div class="pt-lg flex items-center justify-center space-x-gutter">
+<div class="h-px bg-border flex-grow"></div>
+<span class="font-caption text-caption text-outline-variant">SÉCURISÉ PAR OLIVECARE AI</span>
+<div class="h-px bg-border flex-grow"></div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer Decorative Element -->
+<div class="w-full h-1 bg-gradient-to-r from-accent-success via-primary-container to-secondary"></div>
+</body></html>
+
+<!-- Register Screen -->
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>OliveCare - Inscription</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#FFFFFF",
+                        "outline-variant": "#c1c8c2",
+                        "text-primary": "#1A1A1A",
+                        "outline": "#717973",
+                        "background": "#f9faf6",
+                        "on-error": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#dadad7",
+                        "on-tertiary-fixed": "#331111",
+                        "border": "#CDD4C6",
+                        "on-surface-variant": "#414844",
+                        "surface-container-highest": "#e2e3e0",
+                        "inverse-primary": "#a5d0b9",
+                        "primary-fixed-dim": "#a5d0b9",
+                        "on-secondary-fixed": "#002114",
+                        "on-primary-fixed": "#002114",
+                        "accent-success": "#52B788",
+                        "tertiary-fixed-dim": "#f5b7b4",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed": "#ffdad8",
+                        "on-background": "#1a1c1a",
+                        "on-primary-fixed-variant": "#274e3d",
+                        "error": "#ba1a1a",
+                        "inverse-surface": "#2f312f",
+                        "surface-variant": "#e2e3e0",
+                        "secondary-container": "#aeeecb",
+                        "text-secondary": "#6B7280",
+                        "on-secondary-fixed-variant": "#0e5138",
+                        "secondary-fixed-dim": "#95d4b3",
+                        "primary-container": "#1b4332",
+                        "background-alt": "#F1F5F0",
+                        "tertiary-container": "#5a302f",
+                        "on-secondary-container": "#316e52",
+                        "on-tertiary-container": "#d29895",
+                        "tertiary": "#401b1b",
+                        "primary-fixed": "#c1ecd4",
+                        "surface-container-high": "#e8e8e5",
+                        "inverse-on-surface": "#f0f1ee",
+                        "error-container": "#ffdad6",
+                        "surface-tint": "#3f6653",
+                        "warning": "#F4A261",
+                        "danger": "#E63946",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#2c694e",
+                        "on-secondary": "#ffffff",
+                        "surface-bright": "#f9faf6",
+                        "secondary-fixed": "#b1f0ce",
+                        "on-error-container": "#93000a",
+                        "info": "#457B9D",
+                        "surface-container": "#eeeeeb",
+                        "primary": "#012d1d",
+                        "on-surface": "#1a1c1a",
+                        "surface-container-low": "#f3f4f1",
+                        "on-primary-container": "#86af99",
+                        "on-tertiary-fixed-variant": "#673a39"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "12px",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "16px",
+                        "base": "8px",
+                        "xl": "32px",
+                        "md": "16px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "lg": "24px",
+                        "card-padding": "16px"
+                    },
+                    "fontFamily": {
+                        "h3": ["Work Sans"],
+                        "h1": ["Work Sans"],
+                        "body": ["Work Sans"],
+                        "h2": ["Work Sans"],
+                        "button": ["Work Sans"],
+                        "caption": ["Work Sans"]
+                    },
+                    "fontSize": {
+                        "h3": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "h1": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "body": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "h2": ["20px", {"lineHeight": "28px", "fontWeight": "700"}],
+                        "button": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                        "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Work Sans', sans-serif; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="flex justify-between items-center w-full px-4 h-16 bg-[#F1F5F0] border-b border-[#CDD4C6] sticky top-0 z-50">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#1B4332] text-2xl" data-icon="potted_plant">potted_plant</span>
+<h1 class="text-xl font-bold text-[#1B4332] font-h1">OliveCare</h1>
+</div>
+<div class="w-8 h-8 rounded-full bg-outline-variant overflow-hidden">
+<img alt="User profile" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmCszm5Dg2amh9wkLrON-N13F1r6xY5slf4KbF08DzL9qQPcKLQXE2_8uR-91e7PFhZGxptOVcU673IFNw7TSFQ-zONFTw3MMPtjz42Lh-6vHa59oxlFtH1at1PQ9sAcA-704R1bmK_S0FxUhzD3J_n5CaSE9n69YUJWzF3PbOp4f3xQ4XP1ZXlEH-j0gkVuAu65DdDfYYMnpe3Rkpzahc1b1w1l5EIqeYLo3aAxqE-FZzngdkoNQeJwuJWYggrD8EEfWytFDsC1g"/>
+</div>
+</header>
+<!-- Main Content: Scrollable Form -->
+<main class="flex-grow flex flex-col items-center px-gutter pt-lg pb-xl max-w-2xl mx-auto w-full">
+<!-- Welcome Hero Section -->
+<div class="w-full mb-lg text-center">
+<div class="w-full h-40 rounded-xl mb-md overflow-hidden relative shadow-sm">
+<div class="absolute inset-0 bg-gradient-to-t from-[#1B4332]/80 to-transparent z-10"></div>
+<img class="w-full h-full object-cover" data-alt="A cinematic, wide-angle shot of a sprawling olive grove in the Mediterranean sun. The lighting is golden hour, casting long soft shadows across the silver-green leaves of the gnarled trees. The aesthetic is clean and modern, evoking a sense of heritage and agricultural technology. The color palette is dominated by rich olive greens, earthy browns, and the bright, warm glow of the setting sun." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoKIOaGhpD44wGHwz0jqeP6GtB4XTAQQaqh5j5VWzLmaw0rmKzXGlEgC-O-B_gahuq-FaeNkeNsNfHtfd15k9xPXTnL8DN_D2U9p2g4XD-AVj7foj-APiDR5FuIAMuR49RMKzEn2wSRemQiPH-91uIBo_atBI-z6nRB357JvzeVPS7pczgDVXVhXkiRSL59dkEaN202jOKgc62vMQRHVBygAcmIUSz8E9HKsfgrL8rCqvIPGIO5NR4v8TBp886w7ryIt78wIalung"/>
+<div class="absolute bottom-4 left-4 z-20 text-white text-left">
+<h2 class="font-h2 text-h2 leading-none">Créer un compte</h2>
+<p class="font-caption text-caption opacity-90 mt-1">Rejoignez la communauté OliveCare</p>
+</div>
+</div>
+</div>
+<!-- Registration Form Card -->
+<div class="bg-surface w-full p-card-padding rounded-xl shadow-[0_2px_10px_rgba(0,0,0,0.05)] border border-border">
+<form class="space-y-md">
+<!-- Nom -->
+<div class="flex flex-col gap-xs">
+<label class="font-button text-text-primary px-1">Nom complet</label>
+<input class="w-full h-[52px] px-md bg-surface border border-border rounded-lg focus:border-primary-container focus:ring-0 transition-colors font-body text-body" placeholder="Ex: Jean Dupont" type="text"/>
+</div>
+<!-- Email -->
+<div class="flex flex-col gap-xs">
+<label class="font-button text-text-primary px-1">Email</label>
+<input class="w-full h-[52px] px-md bg-surface border border-border rounded-lg focus:border-primary-container focus:ring-0 transition-colors font-body text-body" placeholder="jean.dupont@email.com" type="email"/>
+</div>
+<!-- Téléphone -->
+<div class="flex flex-col gap-xs">
+<label class="font-button text-text-primary px-1">Téléphone</label>
+<input class="w-full h-[52px] px-md bg-surface border border-border rounded-lg focus:border-primary-container focus:ring-0 transition-colors font-body text-body" placeholder="+33 6 00 00 00 00" type="tel"/>
+</div>
+<!-- Région Dropdown -->
+<div class="flex flex-col gap-xs">
+<label class="font-button text-text-primary px-1">Région</label>
+<div class="relative">
+<select class="w-full h-[52px] px-md bg-surface border border-border rounded-lg focus:border-primary-container focus:ring-0 transition-colors appearance-none font-body text-body pr-10">
+<option disabled="" selected="" value="">Sélectionnez votre région</option>
+<option>Provence-Alpes-Côte d'Azur</option>
+<option>Occitanie</option>
+<option>Corse</option>
+<option>Auvergne-Rhône-Alpes</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none text-outline" data-icon="expand_more">expand_more</span>
+</div>
+</div>
+<!-- Mot de passe -->
+<div class="flex flex-col gap-xs">
+<label class="font-button text-text-primary px-1">Mot de passe</label>
+<div class="relative">
+<input class="w-full h-[52px] px-md bg-surface border border-border rounded-lg focus:border-primary-container focus:ring-0 transition-colors font-body text-body" placeholder="••••••••" type="password"/>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 cursor-pointer text-outline" data-icon="visibility">visibility</span>
+</div>
+</div>
+<!-- Password Strength Indicators -->
+<div class="bg-background-alt p-md rounded-lg space-y-xs">
+<p class="font-caption text-caption text-text-secondary mb-2">Le mot de passe doit contenir :</p>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-accent-success" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-caption text-caption text-text-primary">8 caractères minimum</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-danger" data-icon="cancel" style="font-variation-settings: 'FILL' 1;">cancel</span>
+<span class="font-caption text-caption text-text-primary">Une lettre majuscule</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-danger" data-icon="cancel" style="font-variation-settings: 'FILL' 1;">cancel</span>
+<span class="font-caption text-caption text-text-primary">Un chiffre ou caractère spécial</span>
+</div>
+</div>
+<!-- Confirmer Mot de passe -->
+<div class="flex flex-col gap-xs">
+<label class="font-button text-text-primary px-1">Confirmer le mot de passe</label>
+<input class="w-full h-[52px] px-md bg-surface border border-border rounded-lg focus:border-primary-container focus:ring-0 transition-colors font-body text-body" placeholder="••••••••" type="password"/>
+</div>
+<!-- Privacy Policy -->
+<div class="flex items-start gap-3 py-sm">
+<input class="mt-1 rounded border-border text-primary-container focus:ring-primary-container" type="checkbox"/>
+<p class="font-caption text-caption text-text-secondary">
+                        J'accepte les <a class="text-primary-container font-semibold underline" href="#">Conditions d'utilisation</a> et la <a class="text-primary-container font-semibold underline" href="#">Politique de confidentialité</a> d'OliveCare.
+                    </p>
+</div>
+<!-- Primary Action Button -->
+<button class="w-full h-12 bg-[#1B4332] text-white font-button text-button rounded-lg active:scale-[0.98] transition-transform flex items-center justify-center gap-2 mt-md" type="submit">
+                    S'inscrire
+                    <span class="material-symbols-outlined text-lg" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<p class="text-center font-body text-body text-text-secondary mt-lg">
+                    Déjà un compte ? <a class="text-primary-container font-bold" href="#">Se connecter</a>
+</p>
+</form>
+</div>
+<!-- Support Info Section -->
+<div class="mt-xl grid grid-cols-2 gap-md w-full">
+<div class="bg-surface-container p-md rounded-xl flex items-center gap-3">
+<div class="bg-primary-container/10 p-2 rounded-full">
+<span class="material-symbols-outlined text-primary-container" data-icon="security">security</span>
+</div>
+<div class="flex flex-col">
+<span class="font-button text-caption leading-tight">Données sécurisées</span>
+</div>
+</div>
+<div class="bg-surface-container p-md rounded-xl flex items-center gap-3">
+<div class="bg-primary-container/10 p-2 rounded-full">
+<span class="material-symbols-outlined text-primary-container" data-icon="support_agent">support_agent</span>
+</div>
+<div class="flex flex-col">
+<span class="font-button text-caption leading-tight">Aide 24/7</span>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer Space -->
+<footer class="p-gutter text-center">
+<p class="font-caption text-caption text-outline opacity-60">© 2024 OliveCare - Agriculture Intelligente</p>
+</footer>
+</body></html>
+
+<!-- Home - Diagnosis Initial -->
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#FFFFFF",
+                    "outline-variant": "#c1c8c2",
+                    "text-primary": "#1A1A1A",
+                    "outline": "#717973",
+                    "background": "#f9faf6",
+                    "on-error": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "surface-dim": "#dadad7",
+                    "on-tertiary-fixed": "#331111",
+                    "border": "#CDD4C6",
+                    "on-surface-variant": "#414844",
+                    "surface-container-highest": "#e2e3e0",
+                    "inverse-primary": "#a5d0b9",
+                    "primary-fixed-dim": "#a5d0b9",
+                    "on-secondary-fixed": "#002114",
+                    "on-primary-fixed": "#002114",
+                    "accent-success": "#52B788",
+                    "tertiary-fixed-dim": "#f5b7b4",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed": "#ffdad8",
+                    "on-background": "#1a1c1a",
+                    "on-primary-fixed-variant": "#274e3d",
+                    "error": "#ba1a1a",
+                    "inverse-surface": "#2f312f",
+                    "surface-variant": "#e2e3e0",
+                    "secondary-container": "#aeeecb",
+                    "text-secondary": "#6B7280",
+                    "on-secondary-fixed-variant": "#0e5138",
+                    "secondary-fixed-dim": "#95d4b3",
+                    "primary-container": "#1b4332",
+                    "background-alt": "#F1F5F0",
+                    "tertiary-container": "#5a302f",
+                    "on-secondary-container": "#316e52",
+                    "on-tertiary-container": "#d29895",
+                    "tertiary": "#401b1b",
+                    "primary-fixed": "#c1ecd4",
+                    "surface-container-high": "#e8e8e5",
+                    "inverse-on-surface": "#f0f1ee",
+                    "error-container": "#ffdad6",
+                    "surface-tint": "#3f6653",
+                    "warning": "#F4A261",
+                    "danger": "#E63946",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary": "#2c694e",
+                    "on-secondary": "#ffffff",
+                    "surface-bright": "#f9faf6",
+                    "secondary-fixed": "#b1f0ce",
+                    "on-error-container": "#93000a",
+                    "info": "#457B9D",
+                    "surface-container": "#eeeeeb",
+                    "primary": "#012d1d",
+                    "on-surface": "#1a1c1a",
+                    "surface-container-low": "#f3f4f1",
+                    "on-primary-container": "#86af99",
+                    "on-tertiary-fixed-variant": "#673a39"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "16px",
+                    "base": "8px",
+                    "xl": "32px",
+                    "md": "16px",
+                    "sm": "8px",
+                    "xs": "4px",
+                    "lg": "24px",
+                    "card-padding": "16px"
+            },
+            "fontFamily": {
+                    "h3": ["Work Sans"],
+                    "h1": ["Work Sans"],
+                    "body": ["Work Sans"],
+                    "h2": ["Work Sans"],
+                    "button": ["Work Sans"],
+                    "caption": ["Work Sans"]
+            },
+            "fontSize": {
+                    "h3": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                    "h1": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "body": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "h2": ["20px", {"lineHeight": "28px", "fontWeight": "700"}],
+                    "button": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                    "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .calendar-grid {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+        }
+        body {
+            font-family: 'Work Sans', sans-serif;
+            background-color: #F1F5F0;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-alt text-on-background">
+<!-- TopAppBar -->
+<header class="bg-[#F1F5F0] dark:bg-stone-950 flex justify-between items-center w-full px-4 h-16 docked full-width top-0 border-b border-[#CDD4C6] dark:border-stone-800 transition-colors duration-200 ease-in-out fixed z-50">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#1B4332] dark:text-emerald-400" style="font-size: 24px;">potted_plant</span>
+<h1 class="font-['Work_Sans'] font-semibold text-lg text-xl font-bold text-[#1B4332] dark:text-emerald-500">OliveCare</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full hover:bg-[#CDD4C6]/20 transition-colors">
+<span class="material-symbols-outlined text-[#1B4332]">notifications</span>
+</button>
+<div class="h-10 w-10 rounded-full overflow-hidden border-2 border-border">
+<img alt="User profile picture" class="w-full h-full object-cover" data-alt="A professional close-up portrait of a Mediterranean olive farmer in his late 40s wearing a clean, rustic linen shirt. He is standing outdoors in a sun-drenched olive grove during the golden hour, with soft, warm sunlight illuminating his face. The background features blurred, lush green olive trees and a clear blue sky, maintaining a modern, high-quality agricultural aesthetic with natural, earthy tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZu_31aU4YSrHQI1om-He-P6Xnew-r2uu3nK0AWmtlj6RG9HSSVlYkZRKWhTwghq7JmjaMqUBvl_VdR6Nmoh4c7E5RSSex53qM5BEnCo4SfMlZcpN9WQtWCdbiPgmouO-EYo5opC444G6BPYwdOXXXCCimQG_8ceAo0wyLmGovZtP733l-i5pp-bshZfTFVtjkqXcaPbcuMsvWKdCJIio2-qmvMh1EjqzRDVccxHugB7NVT1XZEzcE7c3rI3RqfEGv25sFRZYskKY"/>
+</div>
+</div>
+</header>
+<main class="pt-20 pb-24 px-4 max-w-md mx-auto">
+<!-- Hero Section -->
+<div class="mb-lg">
+<h2 class="font-h1 text-h1 text-primary mb-xs">Welcome back, Ahmed</h2>
+<p class="font-body text-body text-text-secondary">Your olive trees are being monitored.</p>
+</div>
+<!-- Camera Actions (Asymmetric CTA Grid) -->
+<div class="grid grid-cols-2 gap-md mb-xl">
+<button class="flex flex-col items-center justify-center bg-primary-container text-white py-lg rounded-xl shadow-sm hover:opacity-90 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-4xl mb-base">camera</span>
+<span class="font-button text-button uppercase tracking-wide">Caméra</span>
+</button>
+<button class="flex flex-col items-center justify-center bg-primary-container text-white py-lg rounded-xl shadow-sm hover:opacity-90 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-4xl mb-base">gallery_thumbnail</span>
+<span class="font-button text-button uppercase tracking-wide">Galerie</span>
+</button>
+</div>
+<!-- Diagnostic Calendar Card -->
+<div class="bg-surface rounded-xl p-card-padding shadow-sm border border-border">
+<div class="flex justify-between items-center mb-md">
+<h3 class="font-h3 text-h3 text-primary">Inspection History</h3>
+<span class="font-caption text-caption text-text-secondary">October 2023</span>
+</div>
+<div class="calendar-grid text-center mb-xs">
+<div class="font-caption text-caption text-outline py-2">S</div>
+<div class="font-caption text-caption text-outline py-2">M</div>
+<div class="font-caption text-caption text-outline py-2">T</div>
+<div class="font-caption text-caption text-outline py-2">W</div>
+<div class="font-caption text-caption text-outline py-2">T</div>
+<div class="font-caption text-caption text-outline py-2">F</div>
+<div class="font-caption text-caption text-outline py-2">S</div>
+</div>
+<div class="calendar-grid gap-y-2">
+<!-- Row 1 -->
+<div class="py-2 text-outline-variant">25</div>
+<div class="py-2 text-outline-variant">26</div>
+<div class="py-2 text-outline-variant">27</div>
+<div class="py-2 text-outline-variant">28</div>
+<div class="py-2 text-outline-variant">29</div>
+<div class="py-2 text-outline-variant">30</div>
+<div class="py-2 relative flex flex-col items-center">
+<span class="font-body text-body">1</span>
+<div class="w-1.5 h-1.5 rounded-full bg-accent-success absolute bottom-0"></div>
+</div>
+<!-- Row 2 -->
+<div class="py-2 flex flex-col items-center">2</div>
+<div class="py-2 flex flex-col items-center">3</div>
+<div class="py-2 relative flex flex-col items-center">
+<span class="font-body text-body">4</span>
+<div class="w-1.5 h-1.5 rounded-full bg-danger absolute bottom-0"></div>
+</div>
+<div class="py-2 flex flex-col items-center">5</div>
+<div class="py-2 flex flex-col items-center font-bold text-primary">6</div>
+<div class="py-2 flex flex-col items-center">7</div>
+<div class="py-2 flex flex-col items-center">8</div>
+<!-- Row 3 -->
+<div class="py-2 relative flex flex-col items-center">
+<span class="font-body text-body">9</span>
+<div class="w-1.5 h-1.5 rounded-full bg-accent-success absolute bottom-0"></div>
+</div>
+<div class="py-2 flex flex-col items-center">10</div>
+<div class="py-2 flex flex-col items-center">11</div>
+<div class="py-2 flex flex-col items-center">12</div>
+<div class="py-2 relative flex flex-col items-center">
+<span class="font-body text-body">13</span>
+<div class="w-1.5 h-1.5 rounded-full bg-accent-success absolute bottom-0"></div>
+</div>
+<div class="py-2 flex flex-col items-center">14</div>
+<div class="py-2 flex flex-col items-center">15</div>
+</div>
+<div class="mt-lg pt-md border-t border-border flex gap-md">
+<div class="flex items-center gap-base">
+<div class="w-3 h-3 rounded-full bg-accent-success"></div>
+<span class="font-caption text-caption text-text-secondary">Healthy (SAIN)</span>
+</div>
+<div class="flex items-center gap-base">
+<div class="w-3 h-3 rounded-full bg-danger"></div>
+<span class="font-caption text-caption text-text-secondary">Sick (MALADE)</span>
+</div>
+</div>
+</div>
+<!-- Recent Activity Bento -->
+<div class="mt-xl">
+<h3 class="font-h3 text-h3 text-primary mb-md">Quick Insights</h3>
+<div class="grid grid-cols-2 gap-md">
+<div class="col-span-2 bg-secondary-container p-card-padding rounded-xl flex items-center justify-between border-l-4 border-secondary">
+<div>
+<p class="font-caption text-caption text-on-secondary-container">Health Score</p>
+<p class="font-h2 text-h2 text-on-secondary-container">92% Optimum</p>
+</div>
+<span class="material-symbols-outlined text-secondary text-4xl">trending_up</span>
+</div>
+<div class="bg-surface p-card-padding rounded-xl border border-border shadow-sm">
+<span class="material-symbols-outlined text-warning mb-xs">wb_sunny</span>
+<p class="font-caption text-caption text-text-secondary">Irrigation</p>
+<p class="font-h3 text-h3 text-primary">In 2 days</p>
+</div>
+<div class="bg-surface p-card-padding rounded-xl border border-border shadow-sm">
+<span class="material-symbols-outlined text-info mb-xs">detection_and_zone</span>
+<p class="font-caption text-caption text-text-secondary">Scanned</p>
+<p class="font-h3 text-h3 text-primary">12 Trees</p>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="bg-[#1B4332] dark:bg-stone-900 fixed bottom-0 w-full flex justify-around items-center h-[60px] px-2 pb-safe z-50 shadow-[0_-2px_10px_rgba(0,0,0,0.1)]">
+<!-- Diagnosis Tab (Active) -->
+<a class="flex flex-col items-center justify-center bg-[#F1F5F0] text-[#1B4332] rounded-2xl p-2 mx-1 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="camera" style="font-variation-settings: 'FILL' 1;">camera</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-wider">Diagnosis</span>
+</a>
+<!-- History Tab -->
+<a class="flex flex-col items-center justify-center text-emerald-100/70 p-2 hover:bg-[#2D6A4F] dark:hover:bg-stone-800 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-wider">History</span>
+</a>
+<!-- Weather Tab -->
+<a class="flex flex-col items-center justify-center text-emerald-100/70 p-2 hover:bg-[#2D6A4F] dark:hover:bg-stone-800 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="cloudy_snowing">cloudy_snowing</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-wider">Weather</span>
+</a>
+<!-- Profile Tab -->
+<a class="flex flex-col items-center justify-center text-emerald-100/70 p-2 hover:bg-[#2D6A4F] dark:hover:bg-stone-800 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-wider">Profile</span>
+</a>
+</nav>
+<!-- FAB for quick action (Only shown on top level as per rules) -->
+<button class="fixed right-6 bottom-20 w-14 h-14 bg-primary text-white rounded-full shadow-lg flex items-center justify-center hover:scale-105 active:scale-95 transition-all">
+<span class="material-symbols-outlined" style="font-size: 28px;">add_a_photo</span>
+</button>
+</body></html>
+
+<!-- Farmer Dashboard -->
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@100;200;300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#FFFFFF",
+                    "outline-variant": "#c1c8c2",
+                    "text-primary": "#1A1A1A",
+                    "outline": "#717973",
+                    "background": "#f9faf6",
+                    "on-error": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "surface-dim": "#dadad7",
+                    "on-tertiary-fixed": "#331111",
+                    "border": "#CDD4C6",
+                    "on-surface-variant": "#414844",
+                    "surface-container-highest": "#e2e3e0",
+                    "inverse-primary": "#a5d0b9",
+                    "primary-fixed-dim": "#a5d0b9",
+                    "on-secondary-fixed": "#002114",
+                    "on-primary-fixed": "#002114",
+                    "accent-success": "#52B788",
+                    "tertiary-fixed-dim": "#f5b7b4",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed": "#ffdad8",
+                    "on-background": "#1a1c1a",
+                    "on-primary-fixed-variant": "#274e3d",
+                    "error": "#ba1a1a",
+                    "inverse-surface": "#2f312f",
+                    "surface-variant": "#e2e3e0",
+                    "secondary-container": "#aeeecb",
+                    "text-secondary": "#6B7280",
+                    "on-secondary-fixed-variant": "#0e5138",
+                    "secondary-fixed-dim": "#95d4b3",
+                    "primary-container": "#1b4332",
+                    "background-alt": "#F1F5F0",
+                    "tertiary-container": "#5a302f",
+                    "on-secondary-container": "#316e52",
+                    "on-tertiary-container": "#d29895",
+                    "tertiary": "#401b1b",
+                    "primary-fixed": "#c1ecd4",
+                    "surface-container-high": "#e8e8e5",
+                    "inverse-on-surface": "#f0f1ee",
+                    "error-container": "#ffdad6",
+                    "surface-tint": "#3f6653",
+                    "warning": "#F4A261",
+                    "danger": "#E63946",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary": "#2c694e",
+                    "on-secondary": "#ffffff",
+                    "surface-bright": "#f9faf6",
+                    "secondary-fixed": "#b1f0ce",
+                    "on-error-container": "#93000a",
+                    "info": "#457B9D",
+                    "surface-container": "#eeeeeb",
+                    "primary": "#012d1d",
+                    "on-surface": "#1a1c1a",
+                    "surface-container-low": "#f3f4f1",
+                    "on-primary-container": "#86af99",
+                    "on-tertiary-fixed-variant": "#673a39"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "16px",
+                    "base": "8px",
+                    "xl": "32px",
+                    "md": "16px",
+                    "sm": "8px",
+                    "xs": "4px",
+                    "lg": "24px",
+                    "card-padding": "16px"
+            },
+            "fontFamily": {
+                    "h3": ["Work Sans"],
+                    "h1": ["Work Sans"],
+                    "body": ["Work Sans"],
+                    "h2": ["Work Sans"],
+                    "button": ["Work Sans"],
+                    "caption": ["Work Sans"]
+            },
+            "fontSize": {
+                    "h3": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                    "h1": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "body": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "h2": ["20px", {"lineHeight": "28px", "fontWeight": "700"}],
+                    "button": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                    "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Work Sans', sans-serif; background-color: #f9faf6; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="bg-[#F1F5F0] dark:bg-stone-950 border-b border-[#CDD4C6] dark:border-stone-800 flex justify-between items-center w-full px-4 h-16 docked full-width top-0 z-40">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#1B4332] dark:text-emerald-400">potted_plant</span>
+<h1 class="text-xl font-bold text-[#1B4332] dark:text-emerald-500 font-h1">OliveCare</h1>
+</div>
+<div class="h-10 w-10 rounded-full overflow-hidden bg-surface-container border border-border">
+<img alt="User" class="w-full h-full object-cover" data-alt="A professional close-up studio portrait of a Mediterranean farmer in his late 40s, smiling warmly. He is wearing a clean, modern olive-colored work shirt. The lighting is soft and natural, coming from the side to highlight skin textures. The background is a soft-focus lush olive grove under a clear bright sky, maintaining a premium and trustworthy corporate agricultural aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwhPj0iyP9ErTfWfSLJkSpnQrl7KrJU35oiRDAA6qZo1X6-VE9A8RqyoZ5a4cwLZ-MU8Lc20OOPpX9soNHx9B66MO9cyhzL1CyncGUfa2CIL5diAOzVuWBWKvLRnKBJEKJ6AX7OFuytbf5UcBF-kdSPf_NKEldEoBABVXKDD6gQ1ygDoZ4WE5SOABmFPFsupMHob-TnLbFE-eo-zbCizPy_w58V4g2oUbWwpgDzvJlWk4pBsiKQYRypoQrPSBtjrV059ETTEnbt3k"/>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-4 pt-6 space-y-6">
+<!-- Welcome Section -->
+<section>
+<h2 class="font-h1 text-h1 text-primary">Tableau de Bord</h2>
+<p class="font-body text-body text-text-secondary mt-1">Surveillance en temps réel de votre oliveraie.</p>
+</section>
+<!-- 2x2 KPI Grid -->
+<section class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+<!-- Card 1: Analyses -->
+<div class="bg-surface p-card-padding rounded-xl shadow-sm border border-border flex flex-col justify-between h-32">
+<div class="flex justify-between items-start">
+<span class="font-caption text-caption text-text-secondary uppercase tracking-tight">Analyses</span>
+<span class="material-symbols-outlined text-secondary opacity-50">analytics</span>
+</div>
+<div class="font-h1 text-h1 text-primary">24</div>
+<div class="text-[10px] text-accent-success flex items-center gap-1 font-semibold">
+<span class="material-symbols-outlined text-[12px]">trending_up</span> +12% ce mois
+                </div>
+</div>
+<!-- Card 2: Santé -->
+<div class="bg-surface p-card-padding rounded-xl shadow-sm border-l-4 border-l-accent-success border-y border-r border-border flex flex-col justify-between h-32">
+<div class="flex justify-between items-start">
+<span class="font-caption text-caption text-text-secondary uppercase tracking-tight">Santé</span>
+<span class="material-symbols-outlined text-accent-success">eco</span>
+</div>
+<div class="font-h1 text-h1 text-primary">87.5%</div>
+<div class="text-[10px] text-text-secondary">Indice global optimal</div>
+</div>
+<!-- Card 3: Malades -->
+<div class="bg-surface p-card-padding rounded-xl shadow-sm border-l-4 border-l-danger border-y border-r border-border flex flex-col justify-between h-32">
+<div class="flex justify-between items-start">
+<span class="font-caption text-caption text-text-secondary uppercase tracking-tight">Malades</span>
+<span class="material-symbols-outlined text-danger" style="font-variation-settings: 'FILL' 1;">error</span>
+</div>
+<div class="font-h1 text-h1 text-danger">3</div>
+<div class="text-[10px] text-text-secondary">Arbres nécessitant soin</div>
+</div>
+<!-- Card 4: Dernière -->
+<div class="bg-surface p-card-padding rounded-xl shadow-sm border border-border flex flex-col justify-between h-32">
+<div class="flex justify-between items-start">
+<span class="font-caption text-caption text-text-secondary uppercase tracking-tight">Dernière</span>
+<span class="material-symbols-outlined text-outline">calendar_today</span>
+</div>
+<div class="font-h2 text-h2 text-primary">15 mars</div>
+<div class="text-[10px] text-text-secondary">Mise à jour à 14:30</div>
+</div>
+</section>
+<!-- Charts Layout: Bento style -->
+<section class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+<!-- Pie Chart: Répartition -->
+<div class="lg:col-span-1 bg-surface p-6 rounded-xl shadow-sm border border-border flex flex-col h-[400px]">
+<h3 class="font-h3 text-h3 text-primary mb-6">Répartition</h3>
+<div class="relative flex-1 flex items-center justify-center">
+<!-- Simple CSS Donut Representation -->
+<div class="relative w-48 h-48 rounded-full flex items-center justify-center" style="background: conic-gradient(#52B788 0% 75%, #E63946 75% 95%, #F4A261 95% 100%);">
+<div class="absolute w-32 h-32 bg-surface rounded-full flex flex-col items-center justify-center">
+<span class="text-h2 font-h2 text-primary">100%</span>
+<span class="text-[10px] text-text-secondary uppercase">Total</span>
+</div>
+</div>
+</div>
+<div class="mt-6 space-y-2">
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-accent-success"></div>
+<span class="text-body font-body">Sain</span>
+</div>
+<span class="font-semibold">75%</span>
+</div>
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-danger"></div>
+<span class="text-body font-body">Oeil de Paon</span>
+</div>
+<span class="font-semibold">20%</span>
+</div>
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-warning"></div>
+<span class="text-body font-body">Cochenille</span>
+</div>
+<span class="font-semibold">5%</span>
+</div>
+</div>
+</div>
+<!-- Line Chart: Evolution -->
+<div class="lg:col-span-2 bg-surface p-6 rounded-xl shadow-sm border border-border flex flex-col h-[400px]">
+<div class="flex justify-between items-center mb-6">
+<h3 class="font-h3 text-h3 text-primary">Évolution mensuelle</h3>
+<select class="text-caption border-border rounded-lg bg-background-alt px-3 py-1 outline-none">
+<option>6 derniers mois</option>
+<option>Cette année</option>
+</select>
+</div>
+<div class="flex-1 relative mt-4">
+<!-- SVG Line Chart Background -->
+<div class="absolute inset-0 flex items-end justify-between px-2 opacity-20 border-b border-border">
+<div class="h-full border-l border-border border-dashed"></div>
+<div class="h-full border-l border-border border-dashed"></div>
+<div class="h-full border-l border-border border-dashed"></div>
+<div class="h-full border-l border-border border-dashed"></div>
+<div class="h-full border-l border-border border-dashed"></div>
+<div class="h-full border-l border-border border-dashed"></div>
+</div>
+<!-- The "Graph" -->
+<div class="absolute inset-0 flex items-end">
+<svg class="w-full h-full" preserveaspectratio="none" viewbox="0 0 600 200">
+<path d="M0,150 Q100,120 200,160 T400,80 T600,40" fill="none" stroke="#2D6A4F" stroke-linecap="round" stroke-width="4"></path>
+<path d="M0,150 Q100,120 200,160 T400,80 T600,40 L600,200 L0,200 Z" fill="url(#grad)" opacity="0.1"></path>
+<defs>
+<lineargradient id="grad" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" style="stop-color:#52B788;stop-opacity:1"></stop>
+<stop offset="100%" style="stop-color:#F1F5F0;stop-opacity:0"></stop>
+</lineargradient>
+</defs>
+</svg>
+</div>
+</div>
+<div class="flex justify-between mt-4 text-[10px] text-text-secondary font-medium uppercase tracking-widest">
+<span>Oct</span><span>Nov</span><span>Déc</span><span>Jan</span><span>Fév</span><span>Mar</span>
+</div>
+</div>
+</section>
+<!-- Recent Activity Asymmetric Card -->
+<section class="bg-primary-container text-on-primary-container p-6 rounded-xl overflow-hidden relative">
+<div class="relative z-10 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="space-y-2">
+<span class="inline-block px-3 py-1 bg-accent-success text-primary text-[10px] font-bold rounded-full uppercase">Nouveau</span>
+<h3 class="text-h2 font-h2 text-white">Prêt pour une nouvelle analyse ?</h3>
+<p class="text-on-primary-container opacity-80 max-w-md">Prenez une photo des feuilles suspectes pour obtenir un diagnostic instantané par IA.</p>
+</div>
+<button class="bg-surface text-primary font-button px-8 py-3 rounded-xl shadow-lg hover:bg-background transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined">photo_camera</span>
+                    Lancer l'analyse
+                </button>
+</div>
+<!-- Decorative shape -->
+<div class="absolute top-0 right-0 w-64 h-64 bg-secondary-container/10 rounded-full -mr-20 -mt-20 blur-3xl"></div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full flex justify-around items-center h-[60px] px-2 pb-safe bg-[#1B4332] dark:bg-stone-900 shadow-[0_-2px_10px_rgba(0,0,0,0.1)] z-50">
+<!-- Diagnosis (Inactive) -->
+<a class="flex flex-col items-center justify-center text-emerald-100/70 p-2 hover:bg-[#2D6A4F] transition-all rounded-xl" href="#">
+<span class="material-symbols-outlined text-[24px]">camera</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-wider mt-1">Diagnosis</span>
+</a>
+<!-- History (Inactive) -->
+<a class="flex flex-col items-center justify-center text-emerald-100/70 p-2 hover:bg-[#2D6A4F] transition-all rounded-xl" href="#">
+<span class="material-symbols-outlined text-[24px]">history</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-wider mt-1">History</span>
+</a>
+<!-- Weather (Inactive) -->
+<a class="flex flex-col items-center justify-center text-emerald-100/70 p-2 hover:bg-[#2D6A4F] transition-all rounded-xl" href="#">
+<span class="material-symbols-outlined text-[24px]">cloudy_snowing</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-wider mt-1">Weather</span>
+</a>
+<!-- Profile (Inactive) -->
+<a class="flex flex-col items-center justify-center text-emerald-100/70 p-2 hover:bg-[#2D6A4F] transition-all rounded-xl" href="#">
+<span class="material-symbols-outlined text-[24px]">person</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-wider mt-1">Profile</span>
+</a>
+<!-- Dashboard (Determined Active by Context) -->
+<!-- Note: The JSON provided "Diagnosis", "History", "Weather", "Profile". 
+             The user requested "Bottom Navigation active on 'Dash.'". 
+             Since 'Dashboard' isn't in the JSON's BottomNavBar array but is the current screen, 
+             and in the absence of a direct "Dashboard" tab in BottomNavBar, we usually map current context. 
+             However, checking the Shared Components JSON specifically for BottomNavBar labels. 
+             If 'Diagnosis' is the closest functional equivalent or if 'Dash' is intended as the 'Home' feel.
+             I will add 'Dash.' as a visual override for this specific screen's requirement while following the style_active_navigation keys.
+        -->
+<div class="flex flex-col items-center justify-center bg-[#F1F5F0] text-[#1B4332] rounded-2xl p-2 mx-1 transition-transform active:scale-95">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-wider mt-1 font-bold">Dash.</span>
+</div>
+</nav>
+</body></html>
+
+<!-- Weather & Risk -->
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#FFFFFF",
+                        "outline-variant": "#c1c8c2",
+                        "text-primary": "#1A1A1A",
+                        "outline": "#717973",
+                        "background": "#f9faf6",
+                        "on-error": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#dadad7",
+                        "on-tertiary-fixed": "#331111",
+                        "border": "#CDD4C6",
+                        "on-surface-variant": "#414844",
+                        "surface-container-highest": "#e2e3e0",
+                        "inverse-primary": "#a5d0b9",
+                        "primary-fixed-dim": "#a5d0b9",
+                        "on-secondary-fixed": "#002114",
+                        "on-primary-fixed": "#002114",
+                        "accent-success": "#52B788",
+                        "tertiary-fixed-dim": "#f5b7b4",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed": "#ffdad8",
+                        "on-background": "#1a1c1a",
+                        "on-primary-fixed-variant": "#274e3d",
+                        "error": "#ba1a1a",
+                        "inverse-surface": "#2f312f",
+                        "surface-variant": "#e2e3e0",
+                        "secondary-container": "#aeeecb",
+                        "text-secondary": "#6B7280",
+                        "on-secondary-fixed-variant": "#0e5138",
+                        "secondary-fixed-dim": "#95d4b3",
+                        "primary-container": "#1b4332",
+                        "background-alt": "#F1F5F0",
+                        "tertiary-container": "#5a302f",
+                        "on-secondary-container": "#316e52",
+                        "on-tertiary-container": "#d29895",
+                        "tertiary": "#401b1b",
+                        "primary-fixed": "#c1ecd4",
+                        "surface-container-high": "#e8e8e5",
+                        "inverse-on-surface": "#f0f1ee",
+                        "error-container": "#ffdad6",
+                        "surface-tint": "#3f6653",
+                        "warning": "#F4A261",
+                        "danger": "#E63946",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#2c694e",
+                        "on-secondary": "#ffffff",
+                        "surface-bright": "#f9faf6",
+                        "secondary-fixed": "#b1f0ce",
+                        "on-error-container": "#93000a",
+                        "info": "#457B9D",
+                        "surface-container": "#eeeeeb",
+                        "primary": "#012d1d",
+                        "on-surface": "#1a1c1a",
+                        "surface-container-low": "#f3f4f1",
+                        "on-primary-container": "#86af99",
+                        "on-tertiary-fixed-variant": "#673a39"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "16px",
+                        "base": "8px",
+                        "xl": "32px",
+                        "md": "16px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "lg": "24px",
+                        "card-padding": "16px"
+                    },
+                    "fontFamily": {
+                        "h3": ["Work Sans"],
+                        "h1": ["Work Sans"],
+                        "body": ["Work Sans"],
+                        "h2": ["Work Sans"],
+                        "button": ["Work Sans"],
+                        "caption": ["Work Sans"]
+                    },
+                    "fontSize": {
+                        "h3": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "h1": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "body": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "h2": ["20px", {"lineHeight": "28px", "fontWeight": "700"}],
+                        "button": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                        "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Work Sans', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .bg-mesh {
+            background-color: #f9faf6;
+            background-image: radial-gradient(at 0% 0%, #F1F5F0 0, transparent 50%), radial-gradient(at 100% 0%, #e1e9dd 0, transparent 50%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col pb-[80px]">
+<!-- TopAppBar -->
+<header class="flex justify-between items-center w-full px-4 h-16 bg-[#F1F5F0] dark:bg-stone-950 border-b border-[#CDD4C6] dark:border-stone-800 sticky top-0 z-40">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#1B4332] dark:text-emerald-400" data-icon="potted_plant">potted_plant</span>
+<h1 class="text-xl font-bold text-[#1B4332] dark:text-emerald-500 font-h1">OliveCare</h1>
+</div>
+<div class="w-8 h-8 rounded-full overflow-hidden border-2 border-border">
+<img alt="User profile picture" data-alt="A professional close-up portrait of a Mediterranean farmer in his 40s, smiling warmly with weathered features, wearing a clean olive-colored linen shirt. The lighting is soft and natural, suggesting early morning in an olive grove. The background is a gently blurred orchard with silvery-green olive leaves under a bright, clear Tunisian sky. The aesthetic is clean, modern, and high-quality light-mode photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAs9iP7HzFaTWvXefu8VH_KLhJwneVWfyagTxOWEufRh_JlJK-OwWjUqo6t9LL7DcxpRMSq_qjcH-S32B4w27pNISsobyQ9fVkS13FFDhDHtOLwBjXjClJhkJS0PjqadVWmhvWfoOi3eFMGIWJClvkbf8tHdJTIcZ-82AqPS124YKShikXxmSfxRZImFyPcBYqLk_AgeLTJZbrmA7OpV-Qk8myAad2b6Zd_-6EKud86O4efSmtS3A4fwF114-7HGk-GOQgAqgdtnZQ"/>
+</div>
+</header>
+<main class="flex-1 p-gutter bg-mesh">
+<!-- Location & Current Main Weather -->
+<section class="mb-xl text-center">
+<div class="inline-flex items-center gap-2 mb-xs px-4 py-1.5 bg-surface/60 backdrop-blur-md rounded-full border border-border/40 shadow-sm">
+<span class="material-symbols-outlined text-primary-container text-[18px]" data-icon="location_on">location_on</span>
+<span class="font-body text-text-secondary">Sfax, Tunisie</span>
+</div>
+<div class="mt-lg relative inline-block">
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-[80px] text-primary-container leading-none" data-icon="cloud">cloud</span>
+<div class="flex items-start">
+<span class="text-[72px] font-bold font-h1 tracking-tighter text-on-background">22</span>
+<span class="text-h2 mt-4 font-bold text-primary-container">°C</span>
+</div>
+<p class="font-h3 text-text-secondary -mt-2">Partiellement nuageux</p>
+</div>
+</div>
+</section>
+<!-- Weather Stats Grid -->
+<div class="grid grid-cols-2 gap-md mb-xl">
+<div class="bg-surface p-card-padding rounded-xl border border-border flex items-center gap-4 shadow-sm">
+<div class="w-10 h-10 rounded-lg bg-background-alt flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined" data-icon="humidity_low">humidity_low</span>
+</div>
+<div>
+<p class="text-caption text-text-secondary">Humidité</p>
+<p class="text-h3 text-on-background">78%</p>
+</div>
+</div>
+<div class="bg-surface p-card-padding rounded-xl border border-border flex items-center gap-4 shadow-sm">
+<div class="w-10 h-10 rounded-lg bg-background-alt flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined" data-icon="rainy">rainy</span>
+</div>
+<div>
+<p class="text-caption text-text-secondary">Précip.</p>
+<p class="text-h3 text-on-background">2mm</p>
+</div>
+</div>
+</div>
+<!-- Risk Level Card -->
+<section class="mb-xl">
+<div class="bg-[#F4A261] p-card-padding rounded-xl shadow-md border-l-[6px] border-[#d4894a]">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-white" data-icon="warning">warning</span>
+<h3 class="text-white font-bold font-h3 tracking-wide">⚠️ RISQUE MODÉRÉ</h3>
+</div>
+<p class="text-white font-body leading-relaxed mb-4">
+                    Les conditions actuelles d'humidité élevée favorisent le développement de l'<strong>Oeil de paon</strong>. Surveillez attentivement les feuilles de vos oliviers pour toute tache circulaire.
+                </p>
+<button class="w-full py-3 bg-white text-[#F4A261] rounded-lg font-button shadow-sm hover:bg-surface-container transition-colors">
+                    VOIR LES RECOMMANDATIONS
+                </button>
+</div>
+</section>
+<!-- Forecast Preview -->
+<section class="mb-md">
+<div class="flex justify-between items-end mb-md">
+<h2 class="text-h2 font-h2 text-on-background">Prévisions 5 jours</h2>
+<span class="text-caption font-semibold text-secondary">VOIR TOUT</span>
+</div>
+<div class="space-y-sm">
+<!-- Day Row -->
+<div class="bg-surface p-md rounded-lg border border-border flex items-center justify-between shadow-sm">
+<span class="w-12 font-h3 text-text-primary">Lun</span>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary" data-icon="wb_sunny">wb_sunny</span>
+<span class="text-caption text-text-secondary">Ensoleillé</span>
+</div>
+<div class="flex items-baseline gap-2">
+<span class="font-h3 text-on-background">24°</span>
+<span class="text-caption text-text-secondary">18°</span>
+</div>
+</div>
+<!-- Day Row -->
+<div class="bg-surface p-md rounded-lg border border-border flex items-center justify-between shadow-sm">
+<span class="w-12 font-h3 text-text-primary">Mar</span>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary" data-icon="partly_cloudy_day">partly_cloudy_day</span>
+<span class="text-caption text-text-secondary">Nuageux</span>
+</div>
+<div class="flex items-baseline gap-2">
+<span class="font-h3 text-on-background">21°</span>
+<span class="text-caption text-text-secondary">16°</span>
+</div>
+</div>
+<!-- Day Row -->
+<div class="bg-surface p-md rounded-lg border border-border flex items-center justify-between shadow-sm">
+<span class="w-12 font-h3 text-text-primary">Mer</span>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary" data-icon="rainy">rainy</span>
+<span class="text-caption text-text-secondary">Averses</span>
+</div>
+<div class="flex items-baseline gap-2">
+<span class="font-h3 text-on-background">19°</span>
+<span class="text-caption text-text-secondary">15°</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Map Section (Agricultural context) -->
+<section class="mt-xl">
+<h2 class="text-h2 font-h2 text-on-background mb-md">Précipitations locales</h2>
+<div class="rounded-xl overflow-hidden border border-border h-48 relative shadow-inner">
+<img alt="Agricultural weather map" data-alt="A sophisticated satellite weather map overlay focusing on the agricultural regions of Sfax, Tunisia. The map uses professional meteorological color coding, with soft green and blue gradients representing moisture and cloud cover levels across an olive grove landscape. High-contrast labels and modern UI markers pinpoint specific farm locations. The style is technical yet elegant, with a soft matte finish typical of high-end agricultural management software." data-location="Sfax" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxVxQynSMobWf2qV-EnXrgw9tf78VfNaoQNrPjhGGUnS1OKl0m4lV07oWSvOgCTru-gOo5IuT0hFNDyrt_5TQokyNd3qC6w2TkcVq0cnMqd8od-vc3PGpTwtw9WwYGzt1q4gy_2gpbf4xo-Psq1p9jBdEIkcG4TtFgXwfQlFH0OTxHSZ8stzzTj_bzoGsrcwhLQdphhlyiUg4cLisIyY4m2ddeQ8MUErQbS8VUXh3PIPcp3RfL4sDcX7hm_INIqG0enIRdQbdRE0E"/>
+<div class="absolute inset-0 bg-primary-container/10 flex items-center justify-center">
+<div class="bg-surface px-4 py-2 rounded-full shadow-lg border border-border flex items-center gap-2">
+<span class="material-symbols-outlined text-danger text-[18px]" data-icon="my_location">my_location</span>
+<span class="text-caption font-bold text-on-background">Votre plantation</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full flex justify-around items-center h-[60px] px-2 pb-safe bg-[#1B4332] dark:bg-stone-900 z-50 shadow-[0_-2px_10px_rgba(0,0,0,0.1)]">
+<button class="flex flex-col items-center justify-center text-emerald-100/70 p-2 hover:bg-[#2D6A4F] active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="camera">camera</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-wider">Diagnosis</span>
+</button>
+<button class="flex flex-col items-center justify-center text-emerald-100/70 p-2 hover:bg-[#2D6A4F] active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-wider">History</span>
+</button>
+<button class="flex flex-col items-center justify-center bg-[#F1F5F0] text-[#1B4332] rounded-2xl p-2 mx-1 active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="cloudy_snowing" style="font-variation-settings: 'FILL' 1;">cloudy_snowing</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-wider font-bold">Weather</span>
+</button>
+<button class="flex flex-col items-center justify-center text-emerald-100/70 p-2 hover:bg-[#2D6A4F] active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-wider">Profile</span>
+</button>
+</nav>
+</body></html>
+
+<!-- Email Verification -->
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#FFFFFF",
+                        "outline-variant": "#c1c8c2",
+                        "text-primary": "#1A1A1A",
+                        "outline": "#717973",
+                        "background": "#f9faf6",
+                        "on-error": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#dadad7",
+                        "on-tertiary-fixed": "#331111",
+                        "border": "#CDD4C6",
+                        "on-surface-variant": "#414844",
+                        "surface-container-highest": "#e2e3e0",
+                        "inverse-primary": "#a5d0b9",
+                        "primary-fixed-dim": "#a5d0b9",
+                        "on-secondary-fixed": "#002114",
+                        "on-primary-fixed": "#002114",
+                        "accent-success": "#52B788",
+                        "tertiary-fixed-dim": "#f5b7b4",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed": "#ffdad8",
+                        "on-background": "#1a1c1a",
+                        "on-primary-fixed-variant": "#274e3d",
+                        "error": "#ba1a1a",
+                        "inverse-surface": "#2f312f",
+                        "surface-variant": "#e2e3e0",
+                        "secondary-container": "#aeeecb",
+                        "text-secondary": "#6B7280",
+                        "on-secondary-fixed-variant": "#0e5138",
+                        "secondary-fixed-dim": "#95d4b3",
+                        "primary-container": "#1b4332",
+                        "background-alt": "#F1F5F0",
+                        "tertiary-container": "#5a302f",
+                        "on-secondary-container": "#316e52",
+                        "on-tertiary-container": "#d29895",
+                        "tertiary": "#401b1b",
+                        "primary-fixed": "#c1ecd4",
+                        "surface-container-high": "#e8e8e5",
+                        "inverse-on-surface": "#f0f1ee",
+                        "error-container": "#ffdad6",
+                        "surface-tint": "#3f6653",
+                        "warning": "#F4A261",
+                        "danger": "#E63946",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#2c694e",
+                        "on-secondary": "#ffffff",
+                        "surface-bright": "#f9faf6",
+                        "secondary-fixed": "#b1f0ce",
+                        "on-error-container": "#93000a",
+                        "info": "#457B9D",
+                        "surface-container": "#eeeeeb",
+                        "primary": "#012d1d",
+                        "on-surface": "#1a1c1a",
+                        "surface-container-low": "#f3f4f1",
+                        "on-primary-container": "#86af99",
+                        "on-tertiary-fixed-variant": "#673a39"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "16px",
+                        "base": "8px",
+                        "xl": "32px",
+                        "md": "16px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "lg": "24px",
+                        "card-padding": "16px"
+                    },
+                    "fontFamily": {
+                        "h3": ["Work Sans"],
+                        "h1": ["Work Sans"],
+                        "body": ["Work Sans"],
+                        "h2": ["Work Sans"],
+                        "button": ["Work Sans"],
+                        "caption": ["Work Sans"]
+                    },
+                    "fontSize": {
+                        "h3": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "h1": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "body": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "h2": ["20px", {"lineHeight": "28px", "fontWeight": "700"}],
+                        "button": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                        "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Work Sans', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col">
+<!-- TopAppBar Shell (Suppressed Navigation for Transactional Screen) -->
+<header class="flex justify-between items-center w-full px-4 h-16 bg-[#F1F5F0] dark:bg-stone-950 border-b border-[#CDD4C6] dark:border-stone-800 sticky top-0 z-50">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#1B4332] dark:text-emerald-400 text-2xl">potted_plant</span>
+<span class="text-xl font-bold text-[#1B4332] dark:text-emerald-500">OliveCare</span>
+</div>
+<div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center border border-border">
+<span class="material-symbols-outlined text-outline text-sm">person</span>
+</div>
+</header>
+<main class="flex-1 flex items-center justify-center p-md">
+<div class="max-w-md w-full">
+<!-- Hero Illustration / Visual Context -->
+<div class="mb-xl text-center">
+<div class="relative w-full h-48 rounded-xl overflow-hidden mb-lg shadow-sm border border-border">
+<img class="w-full h-full object-cover" data-alt="A clean, minimalist digital 3D illustration of an envelope icon floating over a lush olive grove at dawn. The scene is bathed in soft, high-key natural lighting, creating a bright and airy light-mode aesthetic. The color palette features deep forest greens, soft sage, and pristine whites, emphasizing a professional agricultural technology brand. The mood is hopeful, secure, and modern." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmBO8wZmOR17XEJWI13ViffWX0R0xJzQD6YGyxZaz1wIcMgTG_83Zk0cwouLbUoeZBo7NFlE-5u_kZiz4KyYJiYRdtDUbPgh3hoQ-9ikB6vMK0-ctj25WLd34mnStENXqY2JiWUClb6k_U2a4aBtXWMXP49aJxw_TJVrleVjt6ACJ-pBDyXMhr4lQ9TOgl8FsO-Jsv3vcqOGKEeU1lXn2QXHJO1rcmZPbGzXTP7paPlmBXT4cURCoS17lJBA_LCcKfhaxUMVVotXM"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/40 to-transparent"></div>
+</div>
+<!-- Verification Header -->
+<div class="flex justify-center mb-sm">
+<div class="w-16 h-16 rounded-full bg-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-primary-container text-4xl">mark_email_read</span>
+</div>
+</div>
+<h1 class="font-h1 text-h1 text-primary-container mb-xs">Vérifiez votre email</h1>
+<p class="font-body text-body text-on-surface-variant px-md">
+                    Nous avons envoyé un lien de confirmation à <span class="font-semibold text-primary">user@email.com</span>. Veuillez cliquer sur ce lien pour activer votre compte.
+                </p>
+</div>
+<!-- Action Section -->
+<div class="bg-surface p-card-padding rounded-xl border border-border shadow-sm space-y-md">
+<div class="flex flex-col gap-sm">
+<button class="w-full h-[48px] flex items-center justify-center gap-2 border border-primary-container text-primary-container font-button text-button rounded-lg hover:bg-background-alt transition-colors duration-200">
+<span class="material-symbols-outlined text-[20px]">refresh</span>
+                        Renvoyer l'email
+                    </button>
+<p class="text-center font-caption text-caption text-outline">
+                        Disponible dans <span class="font-medium text-text-primary">60s</span>
+</p>
+</div>
+<!-- Info Box (Admin Approval Notification) -->
+<div class="bg-info/10 border-l-4 border-info p-md rounded-r-lg flex gap-md items-start">
+<span class="material-symbols-outlined text-info mt-0.5">info</span>
+<div>
+<p class="font-body text-body font-semibold text-info mb-1">Approbation administrative</p>
+<p class="font-caption text-caption text-info/90">
+                            Une fois votre email vérifié, votre accès devra être validé par un administrateur OliveCare pour garantir la sécurité du réseau agricole.
+                        </p>
+</div>
+</div>
+</div>
+<!-- Secondary Actions -->
+<div class="mt-xl text-center">
+<a class="font-button text-button text-secondary hover:underline flex items-center justify-center gap-1" href="#">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+                    Retour à la connexion
+                </a>
+</div>
+</div>
+</main>
+<!-- Footer Space -->
+<footer class="p-md text-center">
+<p class="font-caption text-caption text-outline-variant">
+            © 2024 OliveCare. Tous droits réservés.
+        </p>
+</footer>
+</body></html>
+
+<!-- Forgot Password -->
+<!DOCTYPE html>
+
+<html lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#FFFFFF",
+                    "outline-variant": "#c1c8c2",
+                    "text-primary": "#1A1A1A",
+                    "outline": "#717973",
+                    "background": "#f9faf6",
+                    "on-error": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "surface-dim": "#dadad7",
+                    "on-tertiary-fixed": "#331111",
+                    "border": "#CDD4C6",
+                    "on-surface-variant": "#414844",
+                    "surface-container-highest": "#e2e3e0",
+                    "inverse-primary": "#a5d0b9",
+                    "primary-fixed-dim": "#a5d0b9",
+                    "on-secondary-fixed": "#002114",
+                    "on-primary-fixed": "#002114",
+                    "accent-success": "#52B788",
+                    "tertiary-fixed-dim": "#f5b7b4",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed": "#ffdad8",
+                    "on-background": "#1a1c1a",
+                    "on-primary-fixed-variant": "#274e3d",
+                    "error": "#ba1a1a",
+                    "inverse-surface": "#2f312f",
+                    "surface-variant": "#e2e3e0",
+                    "secondary-container": "#aeeecb",
+                    "text-secondary": "#6B7280",
+                    "on-secondary-fixed-variant": "#0e5138",
+                    "secondary-fixed-dim": "#95d4b3",
+                    "primary-container": "#1b4332",
+                    "background-alt": "#F1F5F0",
+                    "tertiary-container": "#5a302f",
+                    "on-secondary-container": "#316e52",
+                    "on-tertiary-container": "#d29895",
+                    "tertiary": "#401b1b",
+                    "primary-fixed": "#c1ecd4",
+                    "surface-container-high": "#e8e8e5",
+                    "inverse-on-surface": "#f0f1ee",
+                    "error-container": "#ffdad6",
+                    "surface-tint": "#3f6653",
+                    "warning": "#F4A261",
+                    "danger": "#E63946",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary": "#2c694e",
+                    "on-secondary": "#ffffff",
+                    "surface-bright": "#f9faf6",
+                    "secondary-fixed": "#b1f0ce",
+                    "on-error-container": "#93000a",
+                    "info": "#457B9D",
+                    "surface-container": "#eeeeeb",
+                    "primary": "#012d1d",
+                    "on-surface": "#1a1c1a",
+                    "surface-container-low": "#f3f4f1",
+                    "on-primary-container": "#86af99",
+                    "on-tertiary-fixed-variant": "#673a39"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "16px",
+                    "base": "8px",
+                    "xl": "32px",
+                    "md": "16px",
+                    "sm": "8px",
+                    "xs": "4px",
+                    "lg": "24px",
+                    "card-padding": "16px"
+            },
+            "fontFamily": {
+                    "h3": ["Work Sans"],
+                    "h1": ["Work Sans"],
+                    "body": ["Work Sans"],
+                    "h2": ["Work Sans"],
+                    "button": ["Work Sans"],
+                    "caption": ["Work Sans"]
+            },
+            "fontSize": {
+                    "h3": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                    "h1": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "body": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "h2": ["20px", {"lineHeight": "28px", "fontWeight": "700"}],
+                    "button": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                    "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Work Sans', sans-serif;
+            background-color: #f9faf6;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background min-h-screen flex flex-col">
+<!-- TopAppBar suppressed as per Destination Rule for Transactional pages -->
+<main class="flex-grow flex items-center justify-center px-gutter py-xl">
+<div class="w-full max-w-md">
+<!-- Branding/Illustration Section -->
+<div class="flex flex-col items-center mb-xl">
+<div class="w-20 h-20 bg-background-alt rounded-full flex items-center justify-center mb-lg border border-border">
+<span class="material-symbols-outlined text-primary-container text-[40px]" data-icon="key">key</span>
+</div>
+<h1 class="font-h1 text-h1 text-on-surface text-center mb-base">Mot de passe oublié</h1>
+<p class="font-body text-body text-text-secondary text-center px-md">
+                    Entrez votre adresse e-mail pour recevoir un lien de réinitialisation de votre mot de passe.
+                </p>
+</div>
+<!-- Form Section -->
+<div class="bg-surface rounded-xl p-card-padding shadow-sm border border-border">
+<form class="space-y-lg" onsubmit="return false;">
+<!-- Input Field -->
+<div class="flex flex-col space-y-xs">
+<label class="font-button text-caption text-on-surface-variant ml-1" for="email">Adresse e-mail</label>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline group-focus-within:text-primary-container transition-colors" data-icon="mail">mail</span>
+<input class="w-full h-[52px] pl-12 pr-4 bg-surface border border-border rounded-lg focus:ring-1 focus:ring-primary-container focus:border-primary-container outline-none transition-all font-body text-body" id="email" placeholder="agriculteur@domaine.com" type="email"/>
+</div>
+</div>
+<!-- Action Button -->
+<button class="w-full h-12 bg-primary-container text-on-primary font-button text-button rounded-lg hover:opacity-90 active:scale-[0.98] transition-all flex items-center justify-center space-x-base shadow-sm" type="submit">
+<span>Envoyer le lien</span>
+<span class="material-symbols-outlined text-[20px]" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</form>
+<!-- Success State (Hidden by default or shown via state logic) -->
+<!-- Provided in prompt as a specific requirement -->
+<div class="mt-lg p-md bg-accent-success/10 border border-accent-success rounded-lg flex items-start space-x-md">
+<span class="material-symbols-outlined text-accent-success mt-0.5" data-icon="check_circle" data-weight="fill" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<div class="flex flex-col">
+<span class="font-h3 text-h3 text-primary">Lien envoyé !</span>
+<p class="font-caption text-caption text-on-secondary-container">Veuillez vérifier votre boîte de réception ainsi que vos courriers indésirables.</p>
+</div>
+</div>
+</div>
+<!-- Back to Login -->
+<div class="mt-xl text-center">
+<a class="inline-flex items-center space-x-base text-primary-container font-button text-button hover:underline" href="#">
+<span class="material-symbols-outlined text-[18px]" data-icon="chevron_left">chevron_left</span>
+<span>Retour à la connexion</span>
+</a>
+</div>
+</div>
+</main>
+<!-- Visual Decoration / Contextual Image -->
+<div class="hidden lg:block fixed bottom-0 right-0 w-1/3 h-2/3 pointer-events-none opacity-20 overflow-hidden">
+<img class="w-full h-full object-cover grayscale brightness-50" data-alt="A macro photography shot of lush olive tree leaves glistening under soft morning sunlight in a Mediterranean orchard. The lighting is ethereal and high-key, highlighting the silver-green textures of the foliage. This nature-inspired background maintains the modern corporate aesthetic with a clean, airy feel, using a palette of deep forest greens and off-white highlights to evoke growth and professional agriculture technology." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3xVA7skSzgTXUQIWnadNSxPsmDRZlTqhfUdgeLWmJq3nF3IsesVDswRz1Ayry97Ag6aFyum6mCTEpKReqQlL2wqyMvWsT9RklJq9eh3SrDSycZMM9XjGOKXBUtA5Li8wBzs6owIFXA4huIBIQ-K-djT0HZLRVn1azadg_7tmCmASYjE6air0WmjdAu00qX_U6gxHCVDIpPZJdG5R9yKrvg7wxwO2Vhh0Fhuk0Z3nefmD5Vdy1AAC-C6AZkQOFqWGGquOUcMjxIE0"/>
+</div>
+<!-- Navigation Shell suppressed for Transactional Screen -->
+</body></html>
+
+<!-- Reset Password -->
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#FFFFFF",
+                        "outline-variant": "#c1c8c2",
+                        "text-primary": "#1A1A1A",
+                        "outline": "#717973",
+                        "background": "#f9faf6",
+                        "on-error": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#dadad7",
+                        "on-tertiary-fixed": "#331111",
+                        "border": "#CDD4C6",
+                        "on-surface-variant": "#414844",
+                        "surface-container-highest": "#e2e3e0",
+                        "inverse-primary": "#a5d0b9",
+                        "primary-fixed-dim": "#a5d0b9",
+                        "on-secondary-fixed": "#002114",
+                        "on-primary-fixed": "#002114",
+                        "accent-success": "#52B788",
+                        "tertiary-fixed-dim": "#f5b7b4",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed": "#ffdad8",
+                        "on-background": "#1a1c1a",
+                        "on-primary-fixed-variant": "#274e3d",
+                        "error": "#ba1a1a",
+                        "inverse-surface": "#2f312f",
+                        "surface-variant": "#e2e3e0",
+                        "secondary-container": "#aeeecb",
+                        "text-secondary": "#6B7280",
+                        "on-secondary-fixed-variant": "#0e5138",
+                        "secondary-fixed-dim": "#95d4b3",
+                        "primary-container": "#1b4332",
+                        "background-alt": "#F1F5F0",
+                        "tertiary-container": "#5a302f",
+                        "on-secondary-container": "#316e52",
+                        "on-tertiary-container": "#d29895",
+                        "tertiary": "#401b1b",
+                        "primary-fixed": "#c1ecd4",
+                        "surface-container-high": "#e8e8e5",
+                        "inverse-on-surface": "#f0f1ee",
+                        "error-container": "#ffdad6",
+                        "surface-tint": "#3f6653",
+                        "warning": "#F4A261",
+                        "danger": "#E63946",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#2c694e",
+                        "on-secondary": "#ffffff",
+                        "surface-bright": "#f9faf6",
+                        "secondary-fixed": "#b1f0ce",
+                        "on-error-container": "#93000a",
+                        "info": "#457B9D",
+                        "surface-container": "#eeeeeb",
+                        "primary": "#012d1d",
+                        "on-surface": "#1a1c1a",
+                        "surface-container-low": "#f3f4f1",
+                        "on-primary-container": "#86af99",
+                        "on-tertiary-fixed-variant": "#673a39"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "16px",
+                        "base": "8px",
+                        "xl": "32px",
+                        "md": "16px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "lg": "24px",
+                        "card-padding": "16px"
+                    },
+                    "fontFamily": {
+                        "h3": ["Work Sans"],
+                        "h1": ["Work Sans"],
+                        "body": ["Work Sans"],
+                        "h2": ["Work Sans"],
+                        "button": ["Work Sans"],
+                        "caption": ["Work Sans"]
+                    },
+                    "fontSize": {
+                        "h3": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "h1": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "body": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "h2": ["20px", {"lineHeight": "28px", "fontWeight": "700"}],
+                        "button": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                        "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Work Sans', sans-serif; background-color: #F1F5F0; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .glass-card { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(12px); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-alt min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="flex justify-between items-center w-full px-4 h-16 bg-[#F1F5F0] dark:bg-stone-950 border-b border-[#CDD4C6] dark:border-stone-800 sticky top-0 z-50">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#1B4332] dark:text-emerald-500 text-2xl" data-icon="potted_plant">potted_plant</span>
+<h1 class="text-xl font-bold text-[#1B4332] dark:text-emerald-500 font-h1">OliveCare</h1>
+</div>
+<div class="h-10 w-10 rounded-full bg-surface-container-highest overflow-hidden border border-border">
+<img alt="User profile picture" class="w-full h-full object-cover" data-alt="A professional headshot of a modern farmer in a light-colored linen shirt, smiling confidently against a soft-focus background of a sun-drenched olive grove. The lighting is warm and natural, following a bright light-mode aesthetic with a palette of soft greens and earthy neutrals. The mood is trustworthy and expert-led, reflecting a high-end agricultural service." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFnak1bXpv7LaaxKGR_FkeQ4SZ6Cb9UIVjNvsXBzGobyMw7h2jBMi_LPCXP3yA4euF79POj6aprfGZgUy1W81IJ0vpwtNNjV-cBlXHbtmAENaLU9CJOR-B3NpGbmrXKUW3suJVYG9ph6MxNPF8Q-0Cju1MCiOYx5G8av2Wu_kSiodgdckVlR0T0lO9du8k4piui1JP7mtH5d77beDGGblDPJ5M8wJFKMi7R3O04M0bTCfosO8agGlJKaJWxO0E87KcOJSonRzGBwk"/>
+</div>
+</header>
+<main class="flex-grow flex items-center justify-center px-gutter py-xl">
+<div class="w-full max-w-md">
+<!-- Reset Password Card -->
+<div class="glass-card p-xl rounded-xl shadow-sm border border-border relative overflow-hidden">
+<!-- Abstract Design Accent -->
+<div class="absolute -top-12 -right-12 w-32 h-32 bg-accent-success/10 rounded-full blur-3xl"></div>
+<div class="relative z-10">
+<header class="mb-lg">
+<h2 class="font-h1 text-h1 text-primary mb-sm">Nouveau mot de passe</h2>
+<p class="font-body text-body text-text-secondary">Assurez la sécurité de votre compte avec un mot de passe robuste.</p>
+</header>
+<form class="space-y-lg">
+<!-- New Password Input -->
+<div class="space-y-xs">
+<label class="font-button text-button text-on-surface ml-1">Nouveau mot de passe</label>
+<div class="relative">
+<input class="w-full h-[52px] px-md pr-12 bg-surface border border-border rounded-lg focus:ring-1 focus:ring-primary-container focus:border-primary-container transition-all outline-none" placeholder="••••••••" type="password"/>
+<button class="absolute right-4 top-1/2 -translate-y-1/2 text-outline" type="button">
+<span class="material-symbols-outlined" data-icon="visibility">visibility</span>
+</button>
+</div>
+</div>
+<!-- Strength Indicator -->
+<div class="space-y-sm">
+<div class="flex justify-between items-center px-1">
+<span class="font-caption text-caption text-text-secondary">Force du mot de passe</span>
+<span class="font-caption text-caption font-semibold text-warning">Moyen</span>
+</div>
+<div class="flex gap-1 h-1.5 w-full">
+<div class="flex-1 bg-accent-success rounded-full"></div>
+<div class="flex-1 bg-accent-success rounded-full"></div>
+<div class="flex-1 bg-warning rounded-full"></div>
+<div class="flex-1 bg-surface-container-highest rounded-full"></div>
+</div>
+<ul class="space-y-1 px-1">
+<li class="flex items-center gap-2 font-caption text-caption text-accent-success">
+<span class="material-symbols-outlined text-[14px]" data-icon="check_circle">check_circle</span>
+                                    Au moins 8 caractères
+                                </li>
+<li class="flex items-center gap-2 font-caption text-caption text-text-secondary">
+<span class="material-symbols-outlined text-[14px]" data-icon="circle">circle</span>
+                                    Un chiffre et un caractère spécial
+                                </li>
+</ul>
+</div>
+<!-- Confirm Password Input -->
+<div class="space-y-xs">
+<label class="font-button text-button text-on-surface ml-1">Confirmer le mot de passe</label>
+<input class="w-full h-[52px] px-md bg-surface border border-border rounded-lg focus:ring-1 focus:ring-primary-container focus:border-primary-container transition-all outline-none" placeholder="••••••••" type="password"/>
+</div>
+<!-- Action Button -->
+<button class="w-full h-[48px] bg-[#1B4332] text-white font-button text-button rounded-lg hover:opacity-90 active:scale-[0.98] transition-all flex items-center justify-center gap-2 mt-xl" type="submit">
+                            Réinitialiser le mot de passe
+                        </button>
+</form>
+<!-- Back to Login -->
+<div class="mt-lg text-center">
+<a class="font-button text-button text-primary-container hover:underline flex items-center justify-center gap-1" href="#">
+<span class="material-symbols-outlined text-[18px]" data-icon="arrow_back">arrow_back</span>
+                            Retour à la connexion
+                        </a>
+</div>
+</div>
+</div>
+<!-- Contextual Decorative Elements (Bento style hint) -->
+<div class="mt-lg grid grid-cols-2 gap-md">
+<div class="bg-surface p-md rounded-xl border border-border flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary-container mb-xs" data-icon="security" data-weight="fill" style="font-variation-settings: 'FILL' 1;">security</span>
+<span class="font-caption text-caption font-semibold">Chiffrement AES-256</span>
+</div>
+<div class="bg-surface p-md rounded-xl border border-border flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary-container mb-xs" data-icon="lock_reset" data-weight="fill" style="font-variation-settings: 'FILL' 1;">lock_reset</span>
+<span class="font-caption text-caption font-semibold">Session sécurisée</span>
+</div>
+</div>
+</div>
+</main>
+<!-- Side Image Decor (Visible on larger screens) -->
+<div class="hidden lg:block fixed left-0 top-16 bottom-0 w-1/4 pointer-events-none opacity-20">
+<img class="w-full h-full object-cover" data-alt="A close-up shot of silver-green olive leaves against a soft morning sky. The lighting is diffused and ethereal, highlighting the natural textures and the serene agricultural setting. The color palette is dominated by muted olives, silvers, and soft sky blues, reinforcing the professional and growth-oriented identity of OliveCare." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYxta-i0viJegxIQCucwZoE1jIaYicGRVqJ-sxOB7ajGG58iHMQ-D7i1_rl2sG1d03YfCBljGNrXirxo-8bdDGt8NAuY5q1WlMKoZzwT1x6rhTJK66VOS_1xfXCSFeBe-lWprDYJe0DqtlPh_cMf6q_AO44gPyKjRSt3KhgBKHQ7aduc3L8J6NYGr_Gz_2T1HKlU89mc21FPCJ3x_bhYOr-IP5h8VoHWVmkvDV4h8-ybLWyPyomkDwnQtZ21TTncIA7w1yKsb16g0"/>
+</div>
+<!-- Empty footer space to account for nav suppression rule as it's a transactional screen -->
+<div class="h-8"></div>
+</body></html>
+
+<!-- Diagnosis Result - Sick -->
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#FFFFFF",
+                        "outline-variant": "#c1c8c2",
+                        "text-primary": "#1A1A1A",
+                        "outline": "#717973",
+                        "background": "#f9faf6",
+                        "on-error": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#dadad7",
+                        "on-tertiary-fixed": "#331111",
+                        "border": "#CDD4C6",
+                        "on-surface-variant": "#414844",
+                        "surface-container-highest": "#e2e3e0",
+                        "inverse-primary": "#a5d0b9",
+                        "primary-fixed-dim": "#a5d0b9",
+                        "on-secondary-fixed": "#002114",
+                        "on-primary-fixed": "#002114",
+                        "accent-success": "#52B788",
+                        "tertiary-fixed-dim": "#f5b7b4",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed": "#ffdad8",
+                        "on-background": "#1a1c1a",
+                        "on-primary-fixed-variant": "#274e3d",
+                        "error": "#ba1a1a",
+                        "inverse-surface": "#2f312f",
+                        "surface-variant": "#e2e3e0",
+                        "secondary-container": "#aeeecb",
+                        "text-secondary": "#6B7280",
+                        "on-secondary-fixed-variant": "#0e5138",
+                        "secondary-fixed-dim": "#95d4b3",
+                        "primary-container": "#1b4332",
+                        "background-alt": "#F1F5F0",
+                        "tertiary-container": "#5a302f",
+                        "on-secondary-container": "#316e52",
+                        "on-tertiary-container": "#d29895",
+                        "tertiary": "#401b1b",
+                        "primary-fixed": "#c1ecd4",
+                        "surface-container-high": "#e8e8e5",
+                        "inverse-on-surface": "#f0f1ee",
+                        "error-container": "#ffdad6",
+                        "surface-tint": "#3f6653",
+                        "warning": "#F4A261",
+                        "danger": "#E63946",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#2c694e",
+                        "on-secondary": "#ffffff",
+                        "surface-bright": "#f9faf6",
+                        "secondary-fixed": "#b1f0ce",
+                        "on-error-container": "#93000a",
+                        "info": "#457B9D",
+                        "surface-container": "#eeeeeb",
+                        "primary": "#012d1d",
+                        "on-surface": "#1a1c1a",
+                        "surface-container-low": "#f3f4f1",
+                        "on-primary-container": "#86af99",
+                        "on-tertiary-fixed-variant": "#673a39"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "16px",
+                        "base": "8px",
+                        "xl": "32px",
+                        "md": "16px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "lg": "24px",
+                        "card-padding": "16px"
+                    },
+                    "fontFamily": {
+                        "h3": ["Work Sans"],
+                        "h1": ["Work Sans"],
+                        "body": ["Work Sans"],
+                        "h2": ["Work Sans"],
+                        "button": ["Work Sans"],
+                        "caption": ["Work Sans"]
+                    },
+                    "fontSize": {
+                        "h3": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "h1": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "body": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "h2": ["20px", {"lineHeight": "28px", "fontWeight": "700"}],
+                        "button": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                        "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body text-on-background min-h-screen">
+<!-- TopAppBar -->
+<header class="flex justify-between items-center w-full px-4 h-16 bg-[#F1F5F0] dark:bg-stone-950 border-b border-[#CDD4C6] dark:border-stone-800 docked full-width top-0 z-40">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#1B4332] dark:text-emerald-400" data-icon="potted_plant">potted_plant</span>
+<h1 class="font-['Work_Sans'] font-bold text-xl text-[#1B4332] dark:text-emerald-500">OliveCare</h1>
+</div>
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-border">
+<img alt="User" data-alt="A professional high-quality close-up studio portrait of a Mediterranean farmer in his fifties, with warm weathered skin and a kind expression, wearing a clean olive green utility shirt. The lighting is soft and natural, emphasizing a bright and trustworthy professional atmosphere. The background is a softly blurred olive grove in morning light, maintaining the nature-inspired corporate aesthetic of the OliveCare platform." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-bgzGSmm3t1WoUwVf65rHXhlmNCfw7Ov0SeBzjfcMD7ZD80N6oEQcy0gimD34lAHfuEH2gmhBUL-BUpjOxvoRG6SXlmO5ej_289LYW4u-g0GgsDz2h9H4U-sLTCLxHdd5Xu8XefbA61tG9gVv5wDWVkXO_NkrzlO9Kr77u40GS5B4X0fHGf_OjuhHS8HnS_wzjijFUni3Gx17fIm6GJXw4PvIFOTNrtwlohAj2RCNB6xv2PnpVpm32YX-7o3vJIOJ8GocCLORz40"/>
+</div>
+</header>
+<main class="px-gutter pt-lg pb-xl max-w-2xl mx-auto space-y-lg">
+<!-- Result Title Section -->
+<section class="space-y-sm">
+<h2 class="font-h1 text-h1 text-primary">Résultat du Diagnostic</h2>
+<p class="font-body text-body text-text-secondary">Analyse effectuée le 24 Mai 2024</p>
+</section>
+<!-- Main Diagnosis Card -->
+<div class="bg-surface rounded-xl shadow-sm border-l-4 border-danger p-card-padding space-y-md">
+<div class="flex justify-between items-start">
+<div class="space-y-xs">
+<span class="px-3 py-1 rounded-full bg-danger text-white text-[10px] font-bold tracking-widest">MALADE</span>
+<h3 class="font-h2 text-h2">Oeil de paon détecté</h3>
+</div>
+<div class="bg-error-container p-2 rounded-lg">
+<span class="material-symbols-outlined text-danger" data-icon="warning">warning</span>
+</div>
+</div>
+<!-- Image of the detected leaf -->
+<div class="relative w-full aspect-video rounded-lg overflow-hidden border border-border">
+<img class="w-full h-full object-cover" data-alt="A hyper-realistic, macro close-up photograph of an olive tree leaf infected with Spilocaea oleaginea, also known as olive peacock spot. The leaf displays distinct dark, circular concentric spots that resemble a peacock's eye, with a yellow halo. The image is captured in bright, natural daylight against a soft-focus background of healthy green foliage, emphasizing the clinical botanical detail for a professional agricultural diagnostic application." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcp_bARUSBXi_wQXV7NYba5-2Q3tJrUpGubyUJoXfdCKjidybhBRAnw7XEtMetz1k38l7aQbD6oHRTGe2u2T8pXfFcaBToThM-zQhsaUsVlLmxTixD7XcTN6b6aZVxo6ALfGO8Djcx_7Ok4JQi9L1y_6SzlsdnT8RfFV3RzZJPrUlvSyEUKrX3D3gVK7-Q0A0uOkcXooitIJV9fYwJ_B5xuNX7qw_m7M3rjlEk4xu0MWMoiC0t0Ck1iNjworRctvZjep9syaoRXZM"/>
+</div>
+<!-- Confidence Bar -->
+<div class="space-y-xs">
+<div class="flex justify-between items-center">
+<span class="font-caption text-caption text-text-secondary">Indice de confiance</span>
+<span class="font-button text-button text-danger">92%</span>
+</div>
+<div class="w-full bg-surface-container-highest h-2.5 rounded-full overflow-hidden">
+<div class="bg-danger h-full rounded-full w-[92%]"></div>
+</div>
+</div>
+<!-- Description -->
+<div class="space-y-xs">
+<p class="font-body text-body text-on-surface-variant leading-relaxed">
+                    Le champignon <i class="italic">Venturia oleaginea</i> a été formellement identifié sur vos feuilles d'olivier. Cette maladie réduit la photosynthèse et peut entraîner une défoliation précoce de l'arbre si elle n'est pas traitée.
+                </p>
+</div>
+</div>
+<!-- Traitement Box -->
+<div class="bg-[#FFF3F3] border border-danger rounded-xl p-card-padding space-y-md">
+<div class="flex items-center gap-2 text-danger">
+<span class="material-symbols-outlined" data-icon="medical_services">medical_services</span>
+<h4 class="font-h3 text-h3">Protocole de Traitement</h4>
+</div>
+<ul class="space-y-base">
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-danger text-[18px] shrink-0" data-icon="check_circle">check_circle</span>
+<span class="font-body text-body text-on-surface">Appliquer un traitement cuprique (bouillie bordelaise) immédiatement.</span>
+</li>
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-danger text-[18px] shrink-0" data-icon="check_circle">check_circle</span>
+<span class="font-body text-body text-on-surface">Tailler les branches les plus denses pour améliorer l'aération de l'arbre.</span>
+</li>
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-danger text-[18px] shrink-0" data-icon="check_circle">check_circle</span>
+<span class="font-body text-body text-on-surface">Éviter les arrosages par aspersion qui favorisent l'humidité du feuillage.</span>
+</li>
+</ul>
+</div>
+<!-- Action Buttons -->
+<div class="flex flex-col gap-base">
+<button class="w-full h-[48px] bg-[#1B4332] text-white rounded-lg font-button flex items-center justify-center gap-2 hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined" data-icon="share">share</span>
+                Partager le rapport
+            </button>
+<button class="w-full h-[48px] border border-[#1B4332] text-[#1B4332] rounded-lg font-button flex items-center justify-center gap-2 hover:bg-[#F1F5F0] transition-colors">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+                Voir l'historique
+            </button>
+</div>
+<!-- Empty spacer for bottom nav -->
+<div class="h-20"></div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full flex justify-around items-center h-[60px] px-2 pb-safe bg-[#1B4332] dark:bg-stone-900 z-50 shadow-[0_-2px_10px_rgba(0,0,0,0.1)]">
+<a class="flex flex-col items-center justify-center bg-[#F1F5F0] text-[#1B4332] rounded-2xl p-2 mx-1 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="camera">camera</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-wider">Diagnosis</span>
+</a>
+<a class="flex flex-col items-center justify-center text-emerald-100/70 p-2 active:scale-95 transition-transform hover:bg-[#2D6A4F] dark:hover:bg-stone-800" href="#">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-wider">History</span>
+</a>
+<a class="flex flex-col items-center justify-center text-emerald-100/70 p-2 active:scale-95 transition-transform hover:bg-[#2D6A4F] dark:hover:bg-stone-800" href="#">
+<span class="material-symbols-outlined" data-icon="cloudy_snowing">cloudy_snowing</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-wider">Weather</span>
+</a>
+<a class="flex flex-col items-center justify-center text-emerald-100/70 p-2 active:scale-95 transition-transform hover:bg-[#2D6A4F] dark:hover:bg-stone-800" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-wider">Profile</span>
+</a>
+</nav>
+</body></html>
+
+<!-- Diagnosis Result - Healthy -->
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>OliveCare - Diagnosis Result</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#FFFFFF",
+                        "outline-variant": "#c1c8c2",
+                        "text-primary": "#1A1A1A",
+                        "outline": "#717973",
+                        "background": "#f9faf6",
+                        "on-error": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#dadad7",
+                        "on-tertiary-fixed": "#331111",
+                        "border": "#CDD4C6",
+                        "on-surface-variant": "#414844",
+                        "surface-container-highest": "#e2e3e0",
+                        "inverse-primary": "#a5d0b9",
+                        "primary-fixed-dim": "#a5d0b9",
+                        "on-secondary-fixed": "#002114",
+                        "on-primary-fixed": "#002114",
+                        "accent-success": "#52B788",
+                        "tertiary-fixed-dim": "#f5b7b4",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed": "#ffdad8",
+                        "on-background": "#1a1c1a",
+                        "on-primary-fixed-variant": "#274e3d",
+                        "error": "#ba1a1a",
+                        "inverse-surface": "#2f312f",
+                        "surface-variant": "#e2e3e0",
+                        "secondary-container": "#aeeecb",
+                        "text-secondary": "#6B7280",
+                        "on-secondary-fixed-variant": "#0e5138",
+                        "secondary-fixed-dim": "#95d4b3",
+                        "primary-container": "#1b4332",
+                        "background-alt": "#F1F5F0",
+                        "tertiary-container": "#5a302f",
+                        "on-secondary-container": "#316e52",
+                        "on-tertiary-container": "#d29895",
+                        "tertiary": "#401b1b",
+                        "primary-fixed": "#c1ecd4",
+                        "surface-container-high": "#e8e8e5",
+                        "inverse-on-surface": "#f0f1ee",
+                        "error-container": "#ffdad6",
+                        "surface-tint": "#3f6653",
+                        "warning": "#F4A261",
+                        "danger": "#E63946",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#2c694e",
+                        "on-secondary": "#ffffff",
+                        "surface-bright": "#f9faf6",
+                        "secondary-fixed": "#b1f0ce",
+                        "on-error-container": "#93000a",
+                        "info": "#457B9D",
+                        "surface-container": "#eeeeeb",
+                        "primary": "#012d1d",
+                        "on-surface": "#1a1c1a",
+                        "surface-container-low": "#f3f4f1",
+                        "on-primary-container": "#86af99",
+                        "on-tertiary-fixed-variant": "#673a39"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "16px",
+                        "base": "8px",
+                        "xl": "32px",
+                        "md": "16px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "lg": "24px",
+                        "card-padding": "16px"
+                    },
+                    "fontFamily": {
+                        "h3": ["Work Sans"],
+                        "h1": ["Work Sans"],
+                        "body": ["Work Sans"],
+                        "h2": ["Work Sans"],
+                        "button": ["Work Sans"],
+                        "caption": ["Work Sans"]
+                    },
+                    "fontSize": {
+                        "h3": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "h1": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "body": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "h2": ["20px", {"lineHeight": "28px", "fontWeight": "700"}],
+                        "button": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                        "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Work Sans', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="flex justify-between items-center w-full px-4 h-16 bg-[#F1F5F0] dark:bg-stone-950 border-b border-[#CDD4C6] dark:border-stone-800 docked full-width top-0 z-50">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#1B4332] dark:text-emerald-400" data-icon="potted_plant">potted_plant</span>
+<h1 class="text-xl font-bold text-[#1B4332] dark:text-emerald-500">OliveCare</h1>
+</div>
+<div class="w-8 h-8 rounded-full overflow-hidden border border-border">
+<img alt="User" data-alt="A professional headshot of a Mediterranean farmer in his late 40s wearing a clean, light-colored utility shirt. The background is a soft-focus olive grove during the golden hour, creating a warm and trustworthy atmosphere. The lighting is natural and flattering, highlighting the farmer's expertise and connection to the land." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAhH0J2b3CGsYfizTuTWlhG-mIHTO97ulSmmEcgZvbeUvk1qPomtNnRfs5uaSsYqd0K3qcYbkiCkvBeO13is3zSKHv6HL6YjGymyh8erAz1gJHzOk5LUqJYrsVLb8PU2f59Gra7YHdvIqwvI8jY_QaLpbq8085aKJkxza30WQLmYQlavVzHAK68Ji_3WTIVbg-N6K-x7TrP2X4Pt--eYZxsd0Fe_5_FWr0IopMUcj6EPDwNLgytdNgZyfmz0mSfypQzdCfdAPuvaI"/>
+</div>
+</header>
+<!-- Main Content -->
+<main class="max-w-md mx-auto p-4 space-y-6">
+<!-- Result Header Section -->
+<div class="flex flex-col items-center text-center space-y-2 py-4">
+<div class="w-20 h-20 rounded-full bg-accent-success/10 flex items-center justify-center mb-2">
+<span class="material-symbols-outlined text-accent-success text-5xl" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<h2 class="font-h1 text-h1 text-primary">Analyse terminée</h2>
+<p class="font-body text-body text-text-secondary">Votre olivier a été examiné avec succès par notre IA.</p>
+</div>
+<!-- Main Diagnosis Card -->
+<div class="bg-surface rounded-xl shadow-sm border-l-4 border-accent-success overflow-hidden">
+<div class="p-card-padding">
+<div class="flex justify-between items-start mb-4">
+<div>
+<span class="inline-block px-3 py-1 rounded-full bg-accent-success text-white font-button text-[10px] uppercase tracking-widest mb-2">SAIN</span>
+<h3 class="font-h2 text-h2 text-primary">Olivier en bonne santé</h3>
+</div>
+<div class="text-right">
+<span class="block font-h2 text-h2 text-accent-success">97%</span>
+<span class="block font-caption text-caption text-text-secondary">Précision</span>
+</div>
+</div>
+<!-- Score Bar -->
+<div class="w-full h-2 bg-surface-container rounded-full mb-6 overflow-hidden">
+<div class="h-full bg-accent-success rounded-full" style="width: 97%;"></div>
+</div>
+<!-- Analysis Details -->
+<div class="space-y-4">
+<div class="aspect-video w-full rounded-lg overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A close-up shot of vibrant, healthy olive leaves shimmering in the Mediterranean sunlight. The leaves are a rich silvery-green, devoid of any spots or discoloration, showing perfect turgidity. In the background, a sprawling, well-maintained olive grove stretches towards a clear blue horizon. The overall lighting is bright and crisp, emphasizing the lush health of the vegetation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuALHj7FhwyDHRUBpLZO06pv4P71SZLWo2d5MKX7WdpKhRehFkcbvy25IcqdGj4ufx8Q9KDRxbK28mMt4mOfUqJAXJICWYvOnw7bIvGuvcb4wLHEYY_7T3FHSFQR5cu1W3Xkt3FD08G0hfLrM1x6tvwp_WIOBaUPpvZ4JQxZedRRV7P0Oae6eIB7sobwTFY6EO8SVs8OksJ4aakHZbvcDvkhtnxDjm0fwFz2vp6Isy0ghHE4PwxvuR6CBSROSoV28wjbXoBzkjGrt1g"/>
+</div>
+<p class="font-body text-body text-on-surface-variant leading-relaxed">
+                        Aucune trace de pathogènes ou de carences nutritionnelles n'a été détectée. Les feuilles présentent une coloration optimale et une structure vigoureuse. Votre arbre bénéficie d'un excellent environnement de croissance.
+                    </p>
+</div>
+</div>
+</div>
+<!-- Highlighted Advice Box -->
+<section class="bg-background-alt p-card-padding rounded-xl border border-border">
+<div class="flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-primary" data-icon="lightbulb">lightbulb</span>
+<h4 class="font-h3 text-h3 text-primary">Conseils d'entretien</h4>
+</div>
+<ul class="space-y-3">
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-secondary text-sm mt-1" data-icon="water_drop">water_drop</span>
+<p class="font-body text-body text-on-surface-variant">Maintenez l'irrigation actuelle, le sol semble parfaitement drainé.</p>
+</li>
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-secondary text-sm mt-1" data-icon="content_cut">content_cut</span>
+<p class="font-body text-body text-on-surface-variant">Une légère taille d'éclaircie peut être envisagée le mois prochain pour optimiser l'ensoleillement.</p>
+</li>
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-secondary text-sm mt-1" data-icon="monitoring">monitoring</span>
+<p class="font-body text-body text-on-surface-variant">Effectuez un nouveau diagnostic dans 30 jours pour le suivi saisonnier.</p>
+</li>
+</ul>
+</section>
+<!-- Actions -->
+<div class="grid grid-cols-2 gap-4 pt-4">
+<button class="h-12 border border-primary text-primary rounded-lg font-button flex items-center justify-center gap-2">
+<span class="material-symbols-outlined" data-icon="share">share</span> Partager
+            </button>
+<button class="h-12 bg-primary text-white rounded-lg font-button flex items-center justify-center gap-2">
+<span class="material-symbols-outlined" data-icon="history">history</span> Historique
+            </button>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full flex justify-around items-center h-[60px] px-2 pb-safe bg-[#1B4332] dark:bg-stone-900 shadow-[0_-2px_10px_rgba(0,0,0,0.1)] z-50">
+<!-- Diagnosis Tab (Active) -->
+<a class="flex flex-col items-center justify-center bg-[#F1F5F0] text-[#1B4332] rounded-2xl p-2 mx-1 transition-transform active:scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="camera" style="font-variation-settings: 'FILL' 1;">camera</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-wider">Diagnosis</span>
+</a>
+<!-- History Tab -->
+<a class="flex flex-col items-center justify-center text-emerald-100/70 p-2 hover:bg-[#2D6A4F] dark:hover:bg-stone-800 transition-transform active:scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-wider">History</span>
+</a>
+<!-- Weather Tab -->
+<a class="flex flex-col items-center justify-center text-emerald-100/70 p-2 hover:bg-[#2D6A4F] dark:hover:bg-stone-800 transition-transform active:scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="cloudy_snowing">cloudy_snowing</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-wider">Weather</span>
+</a>
+<!-- Profile Tab -->
+<a class="flex flex-col items-center justify-center text-emerald-100/70 p-2 hover:bg-[#2D6A4F] dark:hover:bg-stone-800 transition-transform active:scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-wider">Profile</span>
+</a>
+</nav>
+</body></html>
+
+<!-- Diagnosis History -->
+<!DOCTYPE html>
+
+<html lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface": "#FFFFFF",
+                      "outline-variant": "#c1c8c2",
+                      "text-primary": "#1A1A1A",
+                      "outline": "#717973",
+                      "background": "#f9faf6",
+                      "on-error": "#ffffff",
+                      "on-primary": "#ffffff",
+                      "surface-dim": "#dadad7",
+                      "on-tertiary-fixed": "#331111",
+                      "border": "#CDD4C6",
+                      "on-surface-variant": "#414844",
+                      "surface-container-highest": "#e2e3e0",
+                      "inverse-primary": "#a5d0b9",
+                      "primary-fixed-dim": "#a5d0b9",
+                      "on-secondary-fixed": "#002114",
+                      "on-primary-fixed": "#002114",
+                      "accent-success": "#52B788",
+                      "tertiary-fixed-dim": "#f5b7b4",
+                      "on-tertiary": "#ffffff",
+                      "tertiary-fixed": "#ffdad8",
+                      "on-background": "#1a1c1a",
+                      "on-primary-fixed-variant": "#274e3d",
+                      "error": "#ba1a1a",
+                      "inverse-surface": "#2f312f",
+                      "surface-variant": "#e2e3e0",
+                      "secondary-container": "#aeeecb",
+                      "text-secondary": "#6B7280",
+                      "on-secondary-fixed-variant": "#0e5138",
+                      "secondary-fixed-dim": "#95d4b3",
+                      "primary-container": "#1b4332",
+                      "background-alt": "#F1F5F0",
+                      "tertiary-container": "#5a302f",
+                      "on-secondary-container": "#316e52",
+                      "on-tertiary-container": "#d29895",
+                      "tertiary": "#401b1b",
+                      "primary-fixed": "#c1ecd4",
+                      "surface-container-high": "#e8e8e5",
+                      "inverse-on-surface": "#f0f1ee",
+                      "error-container": "#ffdad6",
+                      "surface-tint": "#3f6653",
+                      "warning": "#F4A261",
+                      "danger": "#E63946",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary": "#2c694e",
+                      "on-secondary": "#ffffff",
+                      "surface-bright": "#f9faf6",
+                      "secondary-fixed": "#b1f0ce",
+                      "on-error-container": "#93000a",
+                      "info": "#457B9D",
+                      "surface-container": "#eeeeeb",
+                      "primary": "#012d1d",
+                      "on-surface": "#1a1c1a",
+                      "surface-container-low": "#f3f4f1",
+                      "on-primary-container": "#86af99",
+                      "on-tertiary-fixed-variant": "#673a39"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "gutter": "16px",
+                      "base": "8px",
+                      "xl": "32px",
+                      "md": "16px",
+                      "sm": "8px",
+                      "xs": "4px",
+                      "lg": "24px",
+                      "card-padding": "16px"
+              },
+              "fontFamily": {
+                      "h3": ["Work Sans"],
+                      "h1": ["Work Sans"],
+                      "body": ["Work Sans"],
+                      "h2": ["Work Sans"],
+                      "button": ["Work Sans"],
+                      "caption": ["Work Sans"]
+              },
+              "fontSize": {
+                      "h3": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                      "h1": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                      "body": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "h2": ["20px", {"lineHeight": "28px", "fontWeight": "700"}],
+                      "button": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                      "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        body { font-family: 'Work Sans', sans-serif; background-color: #f9faf6; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-[80px]">
+<!-- TopAppBar -->
+<header class="bg-[#F1F5F0] dark:bg-stone-950 border-b border-[#CDD4C6] dark:border-stone-800 sticky top-0 z-40">
+<div class="flex justify-between items-center w-full px-4 h-16">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#1B4332] dark:text-emerald-400" data-icon="potted_plant">potted_plant</span>
+<h1 class="font-['Work_Sans'] font-semibold text-lg text-[#1B4332] dark:text-emerald-400">Mes diagnostics</h1>
+</div>
+<div class="w-8 h-8 rounded-full overflow-hidden border-2 border-border">
+<img alt="Profile" data-alt="Close-up professional portrait of a senior agronomist with a warm, friendly expression, wearing a neutral-colored linen shirt. The background is a soft-focus Mediterranean olive orchard at sunrise, bathed in golden hour light. The style is clean, modern, and high-contrast, matching the professional agricultural tech aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmAhXo3rn7nYK8ect3OQ9VMtObqngv-J95rnGCrEQYtYjCnLBrrN8GnHwgpL-T7MoJ0Pweq2E5h_1baelB3L421wtWJtAlTlwNLXrbLybdqCpTeTTA1_bSX5dbO2_1pJ-2GTnziY-3JazWn6h-NHaQ_pUpSoJpPZA1O6pboGvtKbQ-rIKz65-4gK0JHfd5plFRVqfIlzmDeGvcN5z9HWYzyMMuSy2xcNoOlLPz4TtXan9yTZoPe65BBCNGkBdjRHtEGy8UgOOZMmQ"/>
+</div>
+</div>
+</header>
+<!-- Filter Chips Container -->
+<div class="px-4 py-4 sticky top-16 bg-background z-30 overflow-x-auto hide-scrollbar flex gap-2">
+<button class="px-6 py-2 rounded-full bg-[#1B4332] text-white font-button text-button shadow-sm transition-colors shrink-0">
+            Tous
+        </button>
+<button class="px-6 py-2 rounded-full bg-surface border border-border text-text-secondary font-button text-button hover:bg-background-alt transition-colors shrink-0">
+            Sains
+        </button>
+<button class="px-6 py-2 rounded-full bg-surface border border-border text-text-secondary font-button text-button hover:bg-background-alt transition-colors shrink-0">
+            Malades
+        </button>
+</div>
+<!-- Scrollable Diagnosis List -->
+<main class="px-4 pb-4 space-y-4">
+<!-- Diagnosis Card 1 - MALADE -->
+<div class="bg-surface rounded-xl border border-border overflow-hidden shadow-sm flex h-[120px] relative">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-danger"></div>
+<div class="w-1/3 h-full">
+<img alt="Olive leaf" class="w-full h-full object-cover" data-alt="Macro photography of an olive tree leaf displaying clear symptoms of fungal infection, with yellow spots and dark circular lesions. The background shows blurred healthy green foliage under bright midday Mediterranean sun. The image is crisp, detailed, and professional, adhering to a botanical scientific observation style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKkoANK6x8UbyHO3G-2Cynx9A56hFsHbFyA3cmsesdwG3BX8cwcEiHjOcDFZqHYwSU2OxE6sRFGTUbMGocGGoOoXCO3ybwYm4gDcuVgYyqLAAim0ky2gR00qTaoYQwNbiou0GaA8M0y9ySRyaHkiIzy76cVPx-Zph9w4Re-mq1hKn6XB48MLlPDyoUWFl_18P3BsD0LziGCma5Eo6zSWGuLpMQWCPzPFTVSZz7svuaxFXU1NVPA0eY_8IzhJoNsX8zWCxpXFPAbfE"/>
+</div>
+<div class="w-2/3 p-3 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="font-h3 text-h3 text-on-surface truncate pr-2">Olea europaea - Nord</h3>
+<span class="px-2 py-0.5 bg-danger text-white text-[10px] font-bold rounded-full uppercase tracking-tighter">MALADE</span>
+</div>
+<p class="text-caption font-caption text-text-secondary mt-1">Diagnostic : Oeil de Paon</p>
+</div>
+<div class="flex items-center text-caption font-caption text-outline">
+<span class="material-symbols-outlined text-[14px] mr-1" data-icon="calendar_today">calendar_today</span>
+                    24 Oct 2023 • 14:30
+                </div>
+</div>
+</div>
+<!-- Diagnosis Card 2 - SAIN -->
+<div class="bg-surface rounded-xl border border-border overflow-hidden shadow-sm flex h-[120px] relative">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-accent-success"></div>
+<div class="w-1/3 h-full">
+<img alt="Healthy olive branch" class="w-full h-full object-cover" data-alt="Detail shot of a perfectly healthy olive branch with lush, silver-green lanceolate leaves and small developing fruit. High-contrast lighting captures the waxy texture of the leaves against a vibrant azure sky. The aesthetic is modern, commercial agricultural photography with natural saturation and sharp clarity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1EvDPfywCJBMP1zvwupoCPpQw7vZ-U7it9Z4A0S1E8g01uwkZhaS_BFBH7tzJrIMCA_JmSB9bczsNVayl0_X4XXtif-bvFS2rIYkwU5gNWBspvFxMNVp5bpEia-NQQXl4DA5IebmWmgkIMR8UYUChs0Xt_rNd5Q3gVaGtLFohAsVArgR6tbkj2hSdIRJO-nf9e9NxBaUC2exTzNOmB7AaOn5XRUjU4aVt57zxbWsqHi9lQyER7PajdyOO4Fn5OjyyI8NLod_VR-A"/>
+</div>
+<div class="w-2/3 p-3 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="font-h3 text-h3 text-on-surface truncate pr-2">Parcelle Est - T42</h3>
+<span class="px-2 py-0.5 bg-accent-success text-white text-[10px] font-bold rounded-full uppercase tracking-tighter">SAIN</span>
+</div>
+<p class="text-caption font-caption text-text-secondary mt-1">Diagnostic : Aucun problème</p>
+</div>
+<div class="flex items-center text-caption font-caption text-outline">
+<span class="material-symbols-outlined text-[14px] mr-1" data-icon="calendar_today">calendar_today</span>
+                    21 Oct 2023 • 09:15
+                </div>
+</div>
+</div>
+<!-- Diagnosis Card 3 - MALADE -->
+<div class="bg-surface rounded-xl border border-border overflow-hidden shadow-sm flex h-[120px] relative">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-danger"></div>
+<div class="w-1/3 h-full">
+<img alt="Olive trunk" class="w-full h-full object-cover" data-alt="A focused close-up of an olive tree trunk bark showing signs of pest infestation and early rot. The lighting is diffused and soft, highlighting the rugged textures and the subtle discoloration of the bark. The image follows a technical botanical aesthetic with professional grade focus on subject matter details." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvGjERCpotOBrj_ZJf7ciwlSrEx_tHQ4C-MzyYWmVW_oVaFB08evcxWeeufCfAAR0wsOvlS0z6td7LY0HgTc-LCEMramjEAxb3IBaO44uhn4XQXZfSAR-Jbf6RRVuvOyBNHdJF-AG6S43B98uIJ-Whx4Bqp56aT9XK4jEDwTln5YksYAhn17RTYofsX5Q4dY2doQyvt6xOCwguGmBlY4Yu-OXyNRPXaLNAkknFDSyyPRt3Ku-AP9E-Fhcg5N3vq6nv4f7leszFyOs"/>
+</div>
+<div class="w-2/3 p-3 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="font-h3 text-h3 text-on-surface truncate pr-2">Tronc Arbre 08</h3>
+<span class="px-2 py-0.5 bg-danger text-white text-[10px] font-bold rounded-full uppercase tracking-tighter">MALADE</span>
+</div>
+<p class="text-caption font-caption text-text-secondary mt-1">Diagnostic : Scolytes</p>
+</div>
+<div class="flex items-center text-caption font-caption text-outline">
+<span class="material-symbols-outlined text-[14px] mr-1" data-icon="calendar_today">calendar_today</span>
+                    18 Oct 2023 • 16:45
+                </div>
+</div>
+</div>
+<!-- Diagnosis Card 4 - SAIN -->
+<div class="bg-surface rounded-xl border border-border overflow-hidden shadow-sm flex h-[120px] relative">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-accent-success"></div>
+<div class="w-1/3 h-full">
+<img alt="Young olive tree" class="w-full h-full object-cover" data-alt="Wide shot of a young, healthy olive sapling planted in fertile, dark soil under a soft afternoon sun. The leaves are vibrant and dust-free, indicating excellent plant health. The overall mood is hopeful and serene, emphasizing growth and agricultural success through technology and care." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBg4Oxkxuza5VwQa6Jg1t584whMrSXZKPD_Ujb32aUPAjT7-MSqU2hHB85qLNw6K69GK0LXT5Hdzz-06s6i4t7GO2RIQR01eT1-u4TSTu7fjYoyru2f8BCMeyynnCS4o94q239N-JG2kpJn-oOruUgPCK4kOKBgiYWZRzCL9nu6OpDEMcw0af5id6S4o98ryTUFYEtBP_Ed2WZ2F2tgCdZFfXuRHF4nkzmWLhfCt7Lh2f_-3BePuzf3O5ilK9LPD96_FIltKpf0Hpo"/>
+</div>
+<div class="w-2/3 p-3 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="font-h3 text-h3 text-on-surface truncate pr-2">Jeune Plant - B01</h3>
+<span class="px-2 py-0.5 bg-accent-success text-white text-[10px] font-bold rounded-full uppercase tracking-tighter">SAIN</span>
+</div>
+<p class="text-caption font-caption text-text-secondary mt-1">Diagnostic : Aucun problème</p>
+</div>
+<div class="flex items-center text-caption font-caption text-outline">
+<span class="material-symbols-outlined text-[14px] mr-1" data-icon="calendar_today">calendar_today</span>
+                    15 Oct 2023 • 11:20
+                </div>
+</div>
+</div>
+<!-- Diagnosis Card 5 - SAIN -->
+<div class="bg-surface rounded-xl border border-border overflow-hidden shadow-sm flex h-[120px] relative">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-accent-success"></div>
+<div class="w-1/3 h-full">
+<img alt="Olive leaves" class="w-full h-full object-cover" data-alt="Cinematic close-up of silver-tinted olive tree leaves fluttering in a light breeze. The lighting is high-key and airy, creating a feeling of freshness and vitality. The color palette centers on natural greens and soft whites, reinforcing the brand's association with plant health and modern environmental care." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeRDWDhlmdsfITjzsTNqPjphcVzvxpkbah6b1tQFLulIr3GvHCpWuarM12egcCGnjsgHtklo0eunesxA_JlOvFFMkA-PIOpdO4BsHm3UHw69Ih5ej301pO36pzc9Ks8Is7bkagZSvmzhOssWPcQMfEX_w_cxXD4RfMdigPZlqfMXAsV5ZCCen5cydDSVRi1KRpVqeG9pBIKE6TvA_JjJBMV-H1HbotIYRdUx5UoD5cXY78_3A0lfLgRByoV1Oy58ikzpFydFojdx8"/>
+</div>
+<div class="w-2/3 p-3 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="font-h3 text-h3 text-on-surface truncate pr-2">Zone Sud-Ouest</h3>
+<span class="px-2 py-0.5 bg-accent-success text-white text-[10px] font-bold rounded-full uppercase tracking-tighter">SAIN</span>
+</div>
+<p class="text-caption font-caption text-text-secondary mt-1">Diagnostic : Aucun problème</p>
+</div>
+<div class="flex items-center text-caption font-caption text-outline">
+<span class="material-symbols-outlined text-[14px] mr-1" data-icon="calendar_today">calendar_today</span>
+                    12 Oct 2023 • 15:55
+                </div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full flex justify-around items-center h-[60px] px-2 pb-safe bg-[#1B4332] dark:bg-stone-900 z-50 shadow-[0_-2px_10px_rgba(0,0,0,0.1)]">
+<a class="flex flex-col items-center justify-center text-emerald-100/70 p-2 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="camera">camera</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-wider mt-0.5">Diagnosis</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#F1F5F0] text-[#1B4332] rounded-2xl p-2 mx-1 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="history" data-weight="fill" style="font-variation-settings: 'FILL' 1;">history</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-wider mt-0.5">History</span>
+</a>
+<a class="flex flex-col items-center justify-center text-emerald-100/70 p-2 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="cloudy_snowing">cloudy_snowing</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-wider mt-0.5">Weather</span>
+</a>
+<a class="flex flex-col items-center justify-center text-emerald-100/70 p-2 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-wider mt-0.5">Profile</span>
+</a>
+</nav>
+</body></html>
+
+<!-- Diagnosis Detail -->
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>OliveCare - Diagnosis Detail</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#FFFFFF",
+                        "outline-variant": "#c1c8c2",
+                        "text-primary": "#1A1A1A",
+                        "outline": "#717973",
+                        "background": "#f9faf6",
+                        "on-error": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#dadad7",
+                        "on-tertiary-fixed": "#331111",
+                        "border": "#CDD4C6",
+                        "on-surface-variant": "#414844",
+                        "surface-container-highest": "#e2e3e0",
+                        "inverse-primary": "#a5d0b9",
+                        "primary-fixed-dim": "#a5d0b9",
+                        "on-secondary-fixed": "#002114",
+                        "on-primary-fixed": "#002114",
+                        "accent-success": "#52B788",
+                        "tertiary-fixed-dim": "#f5b7b4",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed": "#ffdad8",
+                        "on-background": "#1a1c1a",
+                        "on-primary-fixed-variant": "#274e3d",
+                        "error": "#ba1a1a",
+                        "inverse-surface": "#2f312f",
+                        "surface-variant": "#e2e3e0",
+                        "secondary-container": "#aeeecb",
+                        "text-secondary": "#6B7280",
+                        "on-secondary-fixed-variant": "#0e5138",
+                        "secondary-fixed-dim": "#95d4b3",
+                        "primary-container": "#1b4332",
+                        "background-alt": "#F1F5F0",
+                        "tertiary-container": "#5a302f",
+                        "on-secondary-container": "#316e52",
+                        "on-tertiary-container": "#d29895",
+                        "tertiary": "#401b1b",
+                        "primary-fixed": "#c1ecd4",
+                        "surface-container-high": "#e8e8e5",
+                        "inverse-on-surface": "#f0f1ee",
+                        "error-container": "#ffdad6",
+                        "surface-tint": "#3f6653",
+                        "warning": "#F4A261",
+                        "danger": "#E63946",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#2c694e",
+                        "on-secondary": "#ffffff",
+                        "surface-bright": "#f9faf6",
+                        "secondary-fixed": "#b1f0ce",
+                        "on-error-container": "#93000a",
+                        "info": "#457B9D",
+                        "surface-container": "#eeeeeb",
+                        "primary": "#012d1d",
+                        "on-surface": "#1a1c1a",
+                        "surface-container-low": "#f3f4f1",
+                        "on-primary-container": "#86af99",
+                        "on-tertiary-fixed-variant": "#673a39"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "16px",
+                        "base": "8px",
+                        "xl": "32px",
+                        "md": "16px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "lg": "24px",
+                        "card-padding": "16px"
+                    },
+                    "fontFamily": {
+                        "h3": ["Work Sans"],
+                        "h1": ["Work Sans"],
+                        "body": ["Work Sans"],
+                        "h2": ["Work Sans"],
+                        "button": ["Work Sans"],
+                        "caption": ["Work Sans"]
+                    },
+                    "fontSize": {
+                        "h3": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "h1": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "body": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "h2": ["20px", {"lineHeight": "28px", "fontWeight": "700"}],
+                        "button": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                        "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Work Sans', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-24">
+<!-- TopAppBar Shell (Suppressed as per "Back" action rule for details screen, using custom detail header) -->
+<header class="sticky top-0 z-50 bg-background/80 backdrop-blur-md px-4 h-16 flex items-center justify-between">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-on-surface">arrow_back</span>
+</button>
+<h1 class="font-h3 text-h3 text-on-surface">Détails du diagnostic</h1>
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-on-surface">share</span>
+</button>
+</header>
+<main class="max-w-md mx-auto px-4 space-y-lg">
+<!-- Large Full Image Section -->
+<section class="relative -mx-4">
+<div class="aspect-[4/3] w-full overflow-hidden shadow-xl">
+<img class="w-full h-full object-cover" data-alt="A hyper-realistic, close-up photograph of an olive tree leaf infected with Peacock Spot disease. The leaf displays distinct circular, dark green to black spots with yellow halos, characteristic of Spilocaea oleagina. The background is a soft-focus Mediterranean olive grove under warm, golden hour sunlight. The visual style is crisp and technical, emphasizing plant pathology details while maintaining a professional agricultural photography aesthetic consistent with a modern AI-powered farming app." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOfeiL0kSdiBwurpPcBQmre4LhsUwsGRBL0Isn94xIoCZIashyK9YfSYTfl2kT5wHtBL4Hmoc3zy2_EO7A7a4vkrMAp3j87zKADD25gCtGv5d9FTTNAKRNkJtocwQnYum2jKxjODu7dfLVN6krWkrv3J8aMPr8m2Ld7L5YPlRqKmdabqGotQ8ReFFh8DO0bPNkpCA1syOtA2A3Nk2KXKcAX4ZgjnveLX0oubq_KSF9R-lLqoHKtpIVR8sEhk5H1Ju0icJVCKBtRG4"/>
+</div>
+<!-- Overlay Badge and Date -->
+<div class="absolute bottom-4 left-4 flex flex-col gap-2">
+<div class="bg-danger text-white font-button px-4 py-1.5 rounded-full inline-flex items-center gap-2 shadow-lg">
+<span class="w-2 h-2 rounded-full bg-white animate-pulse"></span>
+                    MALADE
+                </div>
+<div class="bg-black/50 backdrop-blur-sm text-white px-3 py-1 rounded-lg font-caption text-caption">
+                    24 Octobre 2023 • 14:30
+                </div>
+</div>
+</section>
+<!-- Analysis Content -->
+<div class="space-y-md">
+<h2 class="font-h1 text-h1 text-primary-container leading-tight">Oeil de paon détecté</h2>
+<!-- Confidence Score Section -->
+<div class="bg-surface p-card-padding rounded-xl border border-border shadow-sm">
+<div class="flex justify-between items-center mb-3">
+<span class="font-h3 text-h3 text-on-surface">Indice de confiance</span>
+<span class="font-h2 text-h2 text-danger">92%</span>
+</div>
+<div class="h-3 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-danger rounded-full" style="width: 92%"></div>
+</div>
+<p class="font-caption text-caption text-text-secondary mt-3">
+                    L'IA a identifié avec une haute précision les symptômes caractéristiques du Peacock Spot sur cet échantillon.
+                </p>
+</div>
+</div>
+<!-- Description -->
+<section class="space-y-sm">
+<h3 class="font-h3 text-h3 text-on-surface">Description</h3>
+<p class="font-body text-body text-on-surface-variant leading-relaxed">
+                L'Oeil de paon (Spilocaea oleagina) est une maladie fongique courante de l'olivier. Elle se manifeste par des taches circulaires foncées entourées d'un halo clair sur la face supérieure des feuilles, évoquant les ocelles des plumes de paon. Sans traitement, elle peut entraîner une défoliation importante et une baisse de rendement.
+            </p>
+</section>
+<!-- Conseils Box -->
+<section class="p-card-padding rounded-xl bg-[#FFF3F3] border-2 border-danger/20 space-y-sm">
+<div class="flex items-center gap-2 text-danger">
+<span class="material-symbols-outlined">lightbulb</span>
+<h3 class="font-h3 text-h3">Conseils de traitement</h3>
+</div>
+<ul class="space-y-3">
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-danger text-sm mt-0.5">check_circle</span>
+<p class="font-body text-body text-on-surface-variant">Traitez immédiatement avec un fongicide à base de cuivre pour stopper la propagation.</p>
+</li>
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-danger text-sm mt-0.5">check_circle</span>
+<p class="font-body text-body text-on-surface-variant">Taillez les branches pour améliorer l'aération à l'intérieur de la canopée.</p>
+</li>
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-danger text-sm mt-0.5">check_circle</span>
+<p class="font-body text-body text-on-surface-variant">Ramassez et brûlez les feuilles infectées tombées au sol.</p>
+</li>
+</ul>
+</section>
+<!-- Action Buttons -->
+<div class="grid grid-cols-1 gap-4 pt-4">
+<button class="bg-primary-container text-white h-12 rounded-xl font-button flex items-center justify-center gap-2 shadow-md active:scale-[0.98] transition-transform">
+<span class="material-symbols-outlined">map</span>
+                Localiser sur la carte
+            </button>
+<button class="border border-primary-container text-primary-container h-12 rounded-xl font-button flex items-center justify-center gap-2 active:scale-[0.98] transition-transform">
+<span class="material-symbols-outlined">picture_as_pdf</span>
+                Télécharger le rapport complet
+            </button>
+</div>
+</main>
+<!-- BottomNavBar (Suppressed for detail screen focus) -->
+</body></html>
+
+<!-- Farmer Profile -->
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#FFFFFF",
+                        "outline-variant": "#c1c8c2",
+                        "text-primary": "#1A1A1A",
+                        "outline": "#717973",
+                        "background": "#f9faf6",
+                        "on-error": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#dadad7",
+                        "on-tertiary-fixed": "#331111",
+                        "border": "#CDD4C6",
+                        "on-surface-variant": "#414844",
+                        "surface-container-highest": "#e2e3e0",
+                        "inverse-primary": "#a5d0b9",
+                        "primary-fixed-dim": "#a5d0b9",
+                        "on-secondary-fixed": "#002114",
+                        "on-primary-fixed": "#002114",
+                        "accent-success": "#52B788",
+                        "tertiary-fixed-dim": "#f5b7b4",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed": "#ffdad8",
+                        "on-background": "#1a1c1a",
+                        "on-primary-fixed-variant": "#274e3d",
+                        "error": "#ba1a1a",
+                        "inverse-surface": "#2f312f",
+                        "surface-variant": "#e2e3e0",
+                        "secondary-container": "#aeeecb",
+                        "text-secondary": "#6B7280",
+                        "on-secondary-fixed-variant": "#0e5138",
+                        "secondary-fixed-dim": "#95d4b3",
+                        "primary-container": "#1b4332",
+                        "background-alt": "#F1F5F0",
+                        "tertiary-container": "#5a302f",
+                        "on-secondary-container": "#316e52",
+                        "on-tertiary-container": "#d29895",
+                        "tertiary": "#401b1b",
+                        "primary-fixed": "#c1ecd4",
+                        "surface-container-high": "#e8e8e5",
+                        "inverse-on-surface": "#f0f1ee",
+                        "error-container": "#ffdad6",
+                        "surface-tint": "#3f6653",
+                        "warning": "#F4A261",
+                        "danger": "#E63946",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#2c694e",
+                        "on-secondary": "#ffffff",
+                        "surface-bright": "#f9faf6",
+                        "secondary-fixed": "#b1f0ce",
+                        "on-error-container": "#93000a",
+                        "info": "#457B9D",
+                        "surface-container": "#eeeeeb",
+                        "primary": "#012d1d",
+                        "on-surface": "#1a1c1a",
+                        "surface-container-low": "#f3f4f1",
+                        "on-primary-container": "#86af99",
+                        "on-tertiary-fixed-variant": "#673a39"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "16px",
+                        "base": "8px",
+                        "xl": "32px",
+                        "md": "16px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "lg": "24px",
+                        "card-padding": "16px"
+                    },
+                    "fontFamily": {
+                        "h3": ["Work Sans"],
+                        "h1": ["Work Sans"],
+                        "body": ["Work Sans"],
+                        "h2": ["Work Sans"],
+                        "button": ["Work Sans"],
+                        "caption": ["Work Sans"]
+                    },
+                    "fontSize": {
+                        "h3": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "h1": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "body": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "h2": ["20px", {"lineHeight": "28px", "fontWeight": "700"}],
+                        "button": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                        "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            user-select: none;
+        }
+        body {
+            font-family: 'Work Sans', sans-serif;
+            background-color: #f9faf6;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-[80px]">
+<!-- TopAppBar -->
+<header class="flex justify-between items-center w-full px-4 h-16 bg-[#F1F5F0] dark:bg-stone-950 border-b border-[#CDD4C6] sticky top-0 z-50">
+<div class="flex items-center gap-base">
+<span class="material-symbols-outlined text-[#1B4332]" data-icon="potted_plant">potted_plant</span>
+<span class="text-xl font-bold text-[#1B4332] dark:text-emerald-500">OliveCare</span>
+</div>
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary-container">
+<img alt="User profile" class="w-full h-full object-cover" data-alt="A professional headshot of a middle-aged Mediterranean farmer with a warm, confident expression. He is wearing a clean linen shirt, standing in a sun-drenched olive grove with soft, dappled light filtering through the silver-green leaves. The photography style is high-end, clean, and modern light-mode aesthetic, emphasizing natural textures and a sophisticated organic color palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwFuRRTfePPEJKtwhgRT5YnRRcgn0H9KWztcOIvQC4LN6MoBM8gSqH61sDjY1RKv6JxliWX-QNBhawPxFqdd_bRkjSot7lPycv6_gVfekWODsfKbgD3yyJjaLsKNQRwszfxuPv2mqCvhJ7NOZt5cwXl2fYJOl-l3JCMp3P6Aii6eC62l6Bv9wABiwHDXmwH8MfsBgXA39ZUc178g9zXsZ6kYKJZKVX689LnJLUiVHUPO2HCxueA8RwQdmHaA1MkYZgudBPSx2DhoM"/>
+</div>
+</header>
+<main class="max-w-2xl mx-auto px-gutter py-xl">
+<!-- Profile Header Section -->
+<section class="flex flex-col items-center mb-xl">
+<div class="relative mb-md">
+<div class="w-32 h-32 rounded-full overflow-hidden border-4 border-surface shadow-md">
+<img alt="User profile picture" class="w-full h-full object-cover" data-alt="A professional close-up portrait of a male olive grove owner with a friendly and trustworthy gaze. He stands against a soft-focus background of lush, healthy olive trees under bright, natural daylight. The image is crisp, modern, and high-contrast, reflecting the OliveCare brand's focus on professional agriculture and technological growth." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2VzI5H_9Ijl0T5cJExI8NWfCcMsKBdHgts05r7OG6j6cXaifN4UYuHcoHpy6O8FVTFMu4XCAfxC8GVktWC1zOItbqV6G9vyE2THOq-wQvvJ8_0954TuyHEPQS14Hnq7WbOHSgqK5N77kgmvex5cMwRTfUimi5phwOY53qgPA5XpvYzS62Lz0x4n81erKsRP4-8MhUeadSoCkXaknlIOfQO33P4JJgitsyIM5YxFi2Op_AvMIU-e4ZNwRzv-yPKO89aAu7NEEES9s"/>
+</div>
+<button class="absolute bottom-1 right-1 bg-primary-container text-on-primary w-10 h-10 rounded-full flex items-center justify-center shadow-lg hover:scale-105 transition-transform active:scale-95">
+<span class="material-symbols-outlined text-[20px]" data-icon="edit">edit</span>
+</button>
+</div>
+<h1 class="font-h1 text-h1 text-on-background">Jean-Marc Olive</h1>
+<p class="font-body text-body text-text-secondary">jeanmarc.olive@agri-tech.com</p>
+</section>
+<!-- Information Groups -->
+<div class="space-y-md">
+<!-- Profile Info Card -->
+<div class="bg-surface rounded-xl p-card-padding border border-border shadow-sm">
+<h3 class="font-h3 text-h3 mb-md text-primary-container flex items-center gap-xs">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+                    Informations personnelles
+                </h3>
+<div class="space-y-base">
+<div class="flex justify-between items-center py-base border-b border-background">
+<span class="font-caption text-caption text-text-secondary">Nom</span>
+<span class="font-body text-body font-semibold">Jean-Marc Olive</span>
+</div>
+<div class="flex justify-between items-center py-base border-b border-background">
+<span class="font-caption text-caption text-text-secondary">Téléphone</span>
+<span class="font-body text-body font-semibold">+216 22 456 789</span>
+</div>
+<div class="flex justify-between items-center py-base">
+<span class="font-caption text-caption text-text-secondary">Région</span>
+<span class="font-body text-body font-semibold">Sfax, Tunisie</span>
+</div>
+</div>
+</div>
+<!-- Security Card -->
+<div class="bg-surface rounded-xl p-card-padding border border-border shadow-sm">
+<h3 class="font-h3 text-h3 mb-md text-primary-container flex items-center gap-xs">
+<span class="material-symbols-outlined" data-icon="security">security</span>
+                    Sécurité
+                </h3>
+<button class="w-full flex justify-between items-center py-base hover:bg-background-alt px-2 -mx-2 rounded-lg transition-colors group">
+<span class="font-body text-body">Changer le mot de passe</span>
+<span class="material-symbols-outlined text-outline-variant group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+<!-- Preferences Card -->
+<div class="bg-surface rounded-xl p-card-padding border border-border shadow-sm">
+<h3 class="font-h3 text-h3 mb-md text-primary-container flex items-center gap-xs">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+                    Préférences
+                </h3>
+<div class="space-y-base">
+<button class="w-full flex justify-between items-center py-base hover:bg-background-alt px-2 -mx-2 rounded-lg transition-colors group">
+<div class="flex flex-col items-start">
+<span class="font-body text-body">Langue</span>
+<span class="font-caption text-caption text-text-secondary">Français (France)</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant" data-icon="language">language</span>
+</button>
+<div class="flex justify-between items-center py-base hover:bg-background-alt px-2 -mx-2 rounded-lg transition-colors">
+<span class="font-body text-body">Notifications</span>
+<div class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-dim peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-accent-success"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Logout Section -->
+<div class="pt-lg">
+<button class="w-full h-12 flex items-center justify-center gap-base font-button text-button text-danger border-2 border-danger rounded-lg hover:bg-error-container/20 transition-colors">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+                    Déconnexion
+                </button>
+<p class="mt-md text-center font-caption text-caption text-outline-variant uppercase tracking-widest">
+                    Version 2.4.0 • OliveCare AI
+                </p>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full flex justify-around items-center h-[60px] px-2 pb-safe bg-[#1B4332] dark:bg-stone-900 shadow-[0_-2px_10px_rgba(0,0,0,0.1)] z-50">
+<a class="flex flex-col items-center justify-center text-emerald-100/70 p-2 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="camera">camera</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-wider">Diagnosis</span>
+</a>
+<a class="flex flex-col items-center justify-center text-emerald-100/70 p-2 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-wider">History</span>
+</a>
+<a class="flex flex-col items-center justify-center text-emerald-100/70 p-2 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="cloudy_snowing">cloudy_snowing</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-wider">Weather</span>
+</a>
+<!-- Active Tab: Profile -->
+<a class="flex flex-col items-center justify-center bg-[#F1F5F0] text-[#1B4332] rounded-2xl p-2 mx-1 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="person" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-wider font-bold">Profile</span>
+</a>
+</nav>
+</body></html>
